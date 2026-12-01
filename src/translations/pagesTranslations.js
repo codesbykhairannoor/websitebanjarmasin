@@ -66,7 +66,7 @@ export const pagesTranslations = {
       ]
     },
     wisata: {
-      
+
       interactiveMap: {
         tag: "✦ RADAR EKSPLORASI SERIBU SUNGAI",
         title: "Peta Interaktif",
