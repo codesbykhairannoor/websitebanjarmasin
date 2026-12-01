@@ -9,6 +9,8 @@
 - **Julukan**: Kota Seribu Sungai (*City of a Thousand Rivers*)
 - **Koordinat Pusat Kota**: `-3.316694, 114.590111` (Zona waktu: WITA / UTC+8)
 - **Hari Jadi**: 24 September 1526 (Berdirinya Kesultanan Banjar oleh Sultan Suriansyah)
+- **Status Administratif**: Terdiri dari 5 Kecamatan (Banjarmasin Tengah, Utara, Selatan, Timur, Barat) dan 52 Kelurahan (luas ±98,46 km²). Sejak UU No. 8 Tahun 2022 ibu kota Provinsi Kalimantan Selatan berpindah ke Banjarbaru, sementara Banjarmasin tetap menjadi pusat perdagangan, Pelabuhan Trisakti, jasa, sejarah, dan pariwisata sungai.
+- **Sejarah Kolonial & Pahlawan**: Perang Banjar dipimpin Pangeran Antasari, Pangeran Hidayatullah, Demang Lehman, dan Ratu Zaleha; bekas Benteng Tatas di tepi Sungai Martapura kini menjadi kawasan Masjid Raya Sabilal Muhtadin.
 - **Karakteristik**: Wilayah delta dataran rendah (< 1 meter dpl) yang dibelah oleh Sungai Barito dan Sungai Martapura beserta ratusan anak sungainya.
 - **Bahasa Situs**: Bahasa Indonesia (`/`), English (`/en`), Bahasa Melayu (`/ms`), 中文 (`/zh`).
 

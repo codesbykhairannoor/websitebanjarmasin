@@ -249,8 +249,8 @@ export default function Kuliner() {
                   key={dish.id}
                   onClick={() => setActiveTab(dish)}
                   className={`p-3.5 sm:p-4 rounded-2xl text-left font-bold transition-all duration-300 flex items-center gap-3 border ${activeTab.id === dish.id
-                      ? 'bg-[#F4C038] text-[var(--martapura-deep)] border-[#F4C038] shadow-[0_4px_20px_rgba(244,192,56,0.3)] lg:translate-x-2'
-                      : 'bg-[var(--card-bg)] text-[var(--text-muted)] hover:text-[var(--text-main)] hover:bg-[var(--glass-border)] border-[var(--glass-border)]'
+                    ? 'bg-[#F4C038] text-[var(--martapura-deep)] border-[#F4C038] shadow-[0_4px_20px_rgba(244,192,56,0.3)] lg:translate-x-2'
+                    : 'bg-[var(--card-bg)] text-[var(--text-muted)] hover:text-[var(--text-main)] hover:bg-[var(--glass-border)] border-[var(--glass-border)]'
                     }`}
                 >
                   <span className="text-2xl sm:text-3xl flex-shrink-0">{dish.icon}</span>

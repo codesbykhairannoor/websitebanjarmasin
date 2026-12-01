@@ -242,12 +242,15 @@ export const pagesTranslations = {
         { year: "1606", title: "Era Keemasan Bandar Lada", subtitle: "Pusat Perdagangan Internasional Nusantara", desc: "Banjarmasin berkembang pesat menjadi bandar perdagangan rempah dunia. Kualitas lada Banjar yang masyhur menarik minat kapal-kapal dagang Eropa (VOC Belanda dan Inggris), Tiongkok, hingga Arab untuk bertransaksi di muara Sungai Barito.", tag: "Perdagangan" },
         { year: "1859", title: "Meletusnya Perang Banjar", subtitle: "Perlawanan Patriotik Rakyat Semesta", desc: "Dicuplik oleh intervensi Belanda terhadap takhta kesultanan, Pangeran Antasari dan Pangeran Hidayatullah memimpin perang gerilya semesta. Perang ini menjadi salah satu perlawanan anti-kolonial terlama dan paling merugikan bagi Belanda.", tag: "Patriotisme" },
         { year: "1945", title: "Gerbang Kemerdekaan & Revolusi", subtitle: "Divisi IV ALRI Pertahanan Kalimantan", desc: "Masyarakat Banjar berjuang mempertahankan kemerdekaan Republik Indonesia melalui Proklamasi Gubernur ALRI Divisi IV pertahanan Kalimantan oleh Hasan Basry pada 17 Mei 1949, menyatukan Kalimantan ke pangkuan Ibu Pertiwi.", tag: "Kemerdekaan" },
+        { year: "2022", title: "Pusat Niaga & Gerbang Wisata (UU 8/2022)", subtitle: "Pasca Perpindahan Ibu Kota Provinsi ke Banjarbaru", desc: "Melalui UU No. 8 Tahun 2022, ibu kota Provinsi Kalimantan Selatan resmi berpindah ke Banjarbaru, sementara Banjarmasin mengukuhkan perannya sebagai pusat perdagangan, jasa, pelabuhan utama (Pelabuhan Trisakti), sejarah, dan pariwisata sungai.", tag: "Transformasi" },
         { year: "Kini", title: "Metropolitan Seribu Sungai", subtitle: "Kota Baiman (Barasih wan Nyaman)", desc: "Banjarmasin terus bertransformasi menjadi kota perdagangan modern dan gerbang logistik Kalimantan, tanpa meninggalkan identitas bahari serta budaya pasar terapung yang mengakar kuat pada peradaban sungai.", tag: "Modernitas" }
       ],
       perangBanjarData: [
         { id: 1, title: "Strategi Perang Benteng Sungai", date: "1859 - 1862", content: "Pejuang Banjar memanfaatkan rute rawa dan sungai-sungai kecil yang rumit sebagai benteng pertahanan alami. Kapal-kapal uap Belanda kerap terjebak di perairan dangkal dan diserang secara dadakan menggunakan perahu jukung berkecepatan tinggi." },
         { id: 2, title: "Tenggelamnya Kapal Onrust", date: "26 Desember 1859", content: "Di bawah komando Tumenggung Suriawati dan Pangeran Antasari, pejuang Banjar berhasil menenggelamkan kapal perang canggih Belanda, benteng terapung 'Onrust', di Sungai Barito bagian Lontar yang mengguncang mental militer kolonial." },
-        { id: 3, title: "Semboyan Waja Sampai Kaputing", date: "Sumpah Pangeran Antasari", content: "Dalam surat balasan kepada Belanda yang membujuknya menyerah, Pangeran Antasari menegaskan pendiriannya: 'Haram Manyerah Waja Sampai Kaputing'—sebuah tekad baja perjuangan yang pantang padam hingga titik darah penghabisan." }
+        { id: 3, title: "Semboyan Waja Sampai Kaputing", date: "Sumpah Pangeran Antasari", content: "Dalam surat balasan kepada Belanda yang membujuknya menyerah, Pangeran Antasari menegaskan pendiriannya: 'Haram Manyerah Waja Sampai Kaputing'—sebuah tekad baja perjuangan yang pantang padam hingga titik darah penghabisan." },
+        { id: 4, title: "Benteng Tatas (Fort Tatas) & Sabilal Muhtadin", date: "Era Kolonial — Kini", content: "Benteng Tatas merupakan markas pertahanan militer Belanda di tepi Sungai Martapura. Pasca kemerdekaan, bekas kawasan benteng ini dibangun menjadi Masjid Raya Sabilal Muhtadin yang megah sebagai simbol kemenangan dan perdamaian." },
+        { id: 5, title: "Demang Lehman & Ratu Zaleha", date: "1859 - 1905", content: "Selain Pangeran Antasari dan Pangeran Hidayatullah, Perang Banjar turut digerakkan oleh panglima tangguh Demang Lehman serta pejuang perempuan Ratu Zaleha yang memimpin perlawanan rakyat di pedalaman Kalimantan Selatan." }
       ]
     },
     profil: {
@@ -293,7 +296,7 @@ export const pagesTranslations = {
       section3Col3Title: "25+ Delta",
       section3Col3Desc: "Kepulauan Kecil Pembentuk Kota",
       section3Col4Title: "5",
-      section3Col4Desc: "Kecamatan Administratif",
+      section3Col4Desc: "Kecamatan (Tengah, Utara, Selatan, Timur, Barat · 98,46 km²)",
       section3Col5Title: "52",
       section3Col5Desc: "Kelurahan Tersebar",
       section4Tag: "Identitas Visual",
@@ -910,12 +913,15 @@ export const pagesTranslations = {
         { year: "1606", title: "Golden Era of the Pepper Port", subtitle: "International Trade Hub", desc: "Banjarmasin grew into a major global spice trading hub.", tag: "Commerce" },
         { year: "1859", title: "Outbreak of the Banjar War", subtitle: "Patriotic Folk Resistance", desc: "Guerrilla resistance against Dutch intervention in the Sultanate's throne.", tag: "Patriotism" },
         { year: "1945", title: "Revolution & Independence", subtitle: "ALRI Division IV Kalimantan Defense", desc: "Struggle to secure and defend the sovereignty of Kalimantan.", tag: "Independence" },
+        { year: "2022", title: "Trade Hub & Tourism Gateway (Law 8/2022)", subtitle: "Provincial Capital Transition to Banjarbaru", desc: "Under Law No. 8 of 2022, South Kalimantan's provincial capital moved to Banjarbaru, while Banjarmasin strengthened its role as the province's commercial center, main port (Trisakti Port), heritage core, and river tourism hub.", tag: "Transformation" },
         { year: "Present", title: "Metropolitan of a Thousand Rivers", subtitle: "Baiman City", desc: "Banjarmasin transforms into a logistics hub while keeping its maritime traditions.", tag: "Modernity" }
       ],
       perangBanjarData: [
         { id: 1, title: "River Fort War Strategy", date: "1859 - 1862", content: "Banjar fighters used intricate swamps and narrow river networks as defensive barriers." },
         { id: 2, title: "Sinking of the Onrust Ship", date: "Dec 26, 1859", content: "Pejuang Banjar successfully sank the Dutch warship 'Onrust' in the Barito River." },
-        { id: 3, title: "Waja Sampai Kaputing Motto", date: "Prince Antasari's Oath", content: "The holy oath: 'Haram Manyerah Waja Sampai Kaputing'—meaning steel-like struggle until the very end." }
+        { id: 3, title: "Waja Sampai Kaputing Motto", date: "Prince Antasari's Oath", content: "The holy oath: 'Haram Manyerah Waja Sampai Kaputing'—meaning steel-like struggle until the very end." },
+        { id: 4, title: "Fort Tatas (Benteng Tatas) & Sabilal Muhtadin", date: "Colonial Era — Present", content: "Fort Tatas was the Dutch military stronghold on the Martapura Riverbank. After independence, its historic grounds became home to the grand Sabilal Muhtadin Mosque." },
+        { id: 5, title: "Demang Lehman & Ratu Zaleha", date: "1859 - 1905", content: "Alongside Prince Antasari and Prince Hidayatullah, the Banjar War was championed by commander Demang Lehman and female resistance leader Ratu Zaleha." }
       ]
     },
     profil: {
@@ -961,7 +967,7 @@ export const pagesTranslations = {
       section3Col3Title: "25+ Deltas",
       section3Col3Desc: "Small delta islands shaping the city",
       section3Col4Title: "5",
-      section3Col4Desc: "Administrative Districts",
+      section3Col4Desc: "Districts (Central, North, South, East, West · 98.46 km²)",
       section3Col5Title: "52",
       section3Col5Desc: "Subdistricts distributed",
       section4Tag: "Visual Identity",
@@ -1586,12 +1592,15 @@ export const pagesTranslations = {
         { year: "1606", title: "Era Keemasan Pelabuhan Lada", subtitle: "Pusat Perdagangan Antarabangsa Nusantara", desc: "Banjarmasin berkembang pesat menjadi pelabuhan rempah antarabangsa.", tag: "Perdagangan" },
         { year: "1859", title: "Perang Banjar Meletus", subtitle: "Perlawanan Patriotik Rakyat", desc: "Perang gerilya rakyat Banjar menentang monopoli Belanda.", tag: "Patriotisme" },
         { year: "1945", title: "Gerbang Kemerdekaan", subtitle: "Divisi IV ALRI Pertahanan Kalimantan", desc: "Perjuangan mempertahankan kemerdekaan Kalimantan.", tag: "Independence" },
+        { year: "2022", title: "Pusat Dagangan & Pelancongan (UU 8/2022)", subtitle: "Perpindahan Ibu Negeri Wilayah ke Banjarbaru", desc: "Melalui UU No. 8 Tahun 2022, ibu negeri Kalimantan Selatan berpindah ke Banjarbaru, manakala Banjarmasin kekal sebagai pusat perniagaan, Pelabuhan Trisakti, sejarah, dan pelancongan sungai.", tag: "Transformasi" },
         { year: "Kini", title: "Metropolitan Seribu Sungai", subtitle: "Kota Baiman", desc: "Transformasi Banjarmasin menjadi bandar moden dengan identiti bahari erat.", tag: "Moderniti" }
       ],
       perangBanjarData: [
         { id: 1, title: "Strategi Perang Benteng Sungai", date: "1859 - 1862", content: "Pahlawan Banjar menggunakan laluan paya dan sungai kecil sebagai benteng semula jadi menentang bot wap Belanda." },
         { id: 2, title: "Penenggelaman Kapal Onrust", date: "26 Disember 1859", content: "Pejuang Banjar berjaya menenggelamkan kapal perang Onrust milik Belanda di Sungai Barito." },
-        { id: 3, title: "Semboyan Waja Sampai Kaputing", date: "Sumpah Pangeran Antasari", content: "Tekad perjuangan 'Haram Manyerah Waja Sampai Kaputing' bermaksud perjuangan diteruskan sehingga ke titisan darah terakhir." }
+        { id: 3, title: "Semboyan Waja Sampai Kaputing", date: "Sumpah Pangeran Antasari", content: "Tekad perjuangan 'Haram Manyerah Waja Sampai Kaputing' bermaksud perjuangan diteruskan sehingga ke titisan darah terakhir." },
+        { id: 4, title: "Kubu Tatas (Fort Tatas) & Sabilal Muhtadin", date: "Era Kolonial — Kini", content: "Kubu Tatas ialah markas pertahanan Belanda di tebing Sungai Martapura yang kini tapaknya menjadi Masjid Raya Sabilal Muhtadin." },
+        { id: 5, title: "Demang Lehman & Ratu Zaleha", date: "1859 - 1905", content: "Selain Pangeran Antasari, Perang Banjar turut dipimpin oleh panglima Demang Lehman dan pejuang wanita Ratu Zaleha." }
       ]
     },
     profil: {
@@ -1637,7 +1646,7 @@ export const pagesTranslations = {
       section3Col3Title: "25+ Delta",
       section3Col3Desc: "Kepulauan Kecil Pembentuk Kota",
       section3Col4Title: "5",
-      section3Col4Desc: "Kecamatan Administratif",
+      section3Col4Desc: "Kecamatan (Tengah, Utara, Selatan, Timur, Barat · 98,46 km²)",
       section3Col5Title: "52",
       section3Col5Desc: "Kelurahan Tersebar",
       section4Tag: "Identitas Visual",
@@ -2260,12 +2269,15 @@ export const pagesTranslations = {
         { year: "1606", title: "世界胡椒港口的黄金时代", subtitle: "国际商贸枢纽", desc: "马辰迅速崛起成为东南亚最重要的全球香料与黑胡椒贸易港口。", tag: "商业繁荣" },
         { year: "1859", title: "班加尔战争全面爆发", subtitle: "全民爱国抗战", desc: "反对荷兰殖民者干涉苏丹国王位继承的全民水乡游击抗战。", tag: "爱国精神" },
         { year: "1945", title: "独立革命抗争", subtitle: "印尼海军第四分部加里曼丹保卫战", desc: "保卫并捍卫加里曼丹领土主权的英勇革命斗争。", tag: "国家独立" },
+        { year: "2022", title: "商贸枢纽与旅游门户（2022年第8号法）", subtitle: "省会迁至班贾尔巴鲁后的新定位", desc: "根据 2022 年第 8 号法令，南加里曼丹省会迁至班贾尔巴鲁，而马辰继续作为全省核心商贸中心、特里萨克蒂主港口及历史河畔旅游门户。", tag: "城市转型" },
         { year: "现代", title: "千河之城的现代化大都市", subtitle: "Baiman 宜居城市", desc: "马辰在保留悠久水上河流传统的同时，成功转型为加里曼丹的现代商贸与物流枢纽。", tag: "现代发展" }
       ],
       perangBanjarData: [
         { id: 1, title: "水寨沼泽防御战术", date: "1859 - 1862年", content: "班加尔抗战战士利用复杂交错的天然沼泽和狭窄河道作为抵御英荷军舰的天然屏障。" },
         { id: 2, title: "击沉“昂鲁斯特号”(Onrust) 战舰", date: "1859年12月26日", content: "班加尔战士在巴里托河上成功击沉了全副武装的荷兰皇家海军蒸汽战舰“昂鲁斯特号”。" },
-        { id: 3, title: "“奋斗到底”誓言名言", date: "安塔萨里亲王的训诫", content: "神圣誓言：“Haram Manyerah Waja Sampai Kaputing”——意为绝不向殖民者妥协，如钢铁般奋斗至死。" }
+        { id: 3, title: "“奋斗到底”誓言名言", date: "安塔萨里亲王的训诫", content: "神圣誓言：“Haram Manyerah Waja Sampai Kaputing”——意为绝不向殖民者妥协，如钢铁般奋斗至死。" },
+        { id: 4, title: "塔塔斯堡（Fort Tatas）与大清真寺", date: "殖民时期 — 现代", content: "塔塔斯堡曾是荷兰军队在马塔普拉河畔的军事要塞，独立后其原址建成了宏伟的 Sabilal Muhtadin 大清真寺。" },
+        { id: 5, title: "德曼·雷曼与扎莱哈女王", date: "1859 - 1905年", content: "除安塔萨里亲王与希达亚图拉亲王外，班加尔战争还由著名将领 Demang Lehman 与女英雄 Ratu Zaleha 共同领导。" }
       ]
     },
     profil: {
@@ -2311,7 +2323,7 @@ export const pagesTranslations = {
       section3Col3Title: "25+ 个三角洲",
       section3Col3Desc: "塑造城市独特版图的小型沙洲",
       section3Col4Title: "5 个",
-      section3Col4Desc: "行政管辖区 (Kecamatan)",
+      section3Col4Desc: "行政管辖区 (中、北、南、东、西区 · 98.46 km²)",
       section3Col5Title: "52 个",
       section3Col5Desc: "遍布全市的基层社区 (Kelurahan)",
       section4Tag: "视觉标志",
