@@ -1,6 +1,6 @@
 # Visit Banjarmasin
 
-> Portal Eksplorasi Wisata, Kuliner, Sejarah & Budaya Resmi Kota Banjarmasin (Kota Seribu Sungai), Kalimantan Selatan, Indonesia. Panduan terpadu untuk destinasi susur sungai, jadwal Pasar Terapung Lok Baintan, kuliner Banjar, rute BRT Trans Banjarbakula, dan tur virtual 3D.
+> Portal Eksplorasi Wisata, Kuliner, Sejarah & Budaya Independen Kota Banjarmasin (Kota Seribu Sungai), Kalimantan Selatan, Indonesia. Panduan terpadu untuk destinasi susur sungai, jadwal Pasar Terapung Lok Baintan, kuliner Banjar, rute BRT Trans Banjarbakula, dan tur virtual 3D.
 
 ## Tentang Platform
 Banjarmasin (-3.316694, 114.590111) adalah ibu kota sejarah dan pusat peradaban sungai tertua di Kalimantan Selatan. Situs ini menyediakan informasi terverifikasi dalam 4 bahasa (Indonesia, English, Melayu, Mandarin) untuk wisatawan, peneliti, dan agen AI.

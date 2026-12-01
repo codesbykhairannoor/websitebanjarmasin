@@ -59,7 +59,7 @@ export default function Providers({ children }) {
         document.documentElement.setAttribute("data-theme", "dark");
         localStorage.setItem("theme", "dark");
       }
-    } catch (e) {}
+    } catch (e) { }
   }, []);
 
   return (

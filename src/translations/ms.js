@@ -37,7 +37,7 @@ export const ms = {
     tooltipAudioMenu: "Pilih Suasana Muzik Banjar"
   },
   footer: {
-    description: "Portal Rasmi Penerokaan Pelancongan & Kebudayaan Bumi Lambung Mangkurat. Menyajikan panduan perjalanan tanpa batasan di Kota Seribu Sungai.",
+    description: "Portal Bebas Penerokaan Pelancongan & Kebudayaan Bumi Lambung Mangkurat. Menyajikan panduan perjalanan lengkap di Kota Seribu Sungai.",
     mascotTitle: "Ditemani Maskot Bekantan",
     mascotSub: "Siaga 24 Jam di Siring Martapura",
     sectionTravel: "Teroka Rasa",
@@ -48,8 +48,8 @@ export const ms = {
       police: "👮‍♂️ Polairud Siring",
       hospital: "🏥 RSUD Ulin"
     },
-    address: "📍 Dewan Bandaraya: Jl. RE Martadinata No.1, Banjarmasin Tengah, Kalimantan Selatan.",
-    copyright: "© 2026 Kerajaan Kota Banjarmasin & Komuniti Pelancongan. Hak cipta terpelihara."
+    address: "📍 Pusat Pelancongan: Kawasan Siring Sungai Martapura, Banjarmasin Tengah, Kalimantan Selatan.",
+    copyright: "© 2026 Visit Banjarmasin — Panduan Pelancongan Bebas (Bukan Laman Rasmi Kerajaan Kota Banjarmasin)."
   },
   assistant: {
     welcome: "Halo sahabat! Saya Panduan Pelancongan Banjar 🧭✨ Sedia membantu anda menerokai kuliner legenda, pelancongan susur sungai, laluan bas BRT, atau sejarah 1526. Ada sebarang pertanyaan?",

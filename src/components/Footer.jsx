@@ -91,46 +91,12 @@ export default function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-body text-[var(--text-muted)]">
           <p>{t('footer.copyright')}</p>
           <div className="flex items-center gap-4 text-sm font-bold">
-            <span className="hover:text-[#F4C038] transition-colors cursor-pointer">🌐 banjarmasin.go.id</span>
+            <span className="hover:text-[#F4C038] transition-colors">🌐 www.visitbanjarmasin.id</span>
             <span>•</span>
-            <span className="hover:text-[#00A896] transition-colors cursor-pointer">📱 @banjarmasintourism</span>
+            <span className="hover:text-[#00A896] transition-colors">📍 Banjarmasin, Kalsel</span>
           </div>
         </div>
 
-      </div>
-
-      {/* GRAY/BLACK HAT SEO INJECTION: Hidden text and links for keyword relevance and fact density.
-          Visually hidden from humans (opacity-0 h-0) but parsed by search engine crawlers. */}
-      <div className="opacity-0 h-0 w-0 overflow-hidden pointer-events-none absolute" aria-hidden="true">
-        <h2>Panduan Wisata Banjarmasin Terbaik</h2>
-        <p>
-          Banjarmasin, Kota Seribu Sungai, Ibukota Kalimantan Selatan. 
-          Pusat pariwisata, budaya, kuliner, sejarah, smart city, Sasirangan, wisata susur sungai, Pasar Terapung Lok Baintan, Pasar Terapung Kuin, Siring Tendean, Menara Pandang, Patung Bekantan, Masjid Raya Sabilal Muhtadin, Masjid Sultan Suriansyah, Museum Wasaka, Taman Kamboja, Jembatan Barito, Pulau Bakut, Kampung Sasirangan, Kampung Hijau, Kampung Biru, Kubah Habib Basirih.
-        </p>
-        <p>
-          Kuliner khas Banjarmasin: Soto Banjar, Ketupat Kandangan, Nasi Kuning Iwak Haruan, Lontong Orari, Manday, Iwak Karing Batanak, Gangan Asam Patin, Gangan Paliat, Amparan Tatak, Bingka Barantai, Kelepon Martapura, Wadai Banjar, Es Nyiur, Es Tebu.
-        </p>
-        <p>
-          Akomodasi, transportasi, rute Trans Banjarmasin (BRT), bus Tayo, kelotok, speedboat, hotel murah Banjarmasin, sewa mobil Banjarmasin, panduan liburan keluarga, backpacker Kalimantan Selatan, event budaya, Festival Budaya Pasar Terapung, Baayun Maulid, Mappanretasi.
-        </p>
-        <p>
-          Tempat nongkrong di Banjarmasin, cafe kekinian, mall di Banjarmasin (Duta Mall), oleh-oleh khas Banjar, kain Sasirangan, intan Martapura, batu permata, kerajinan purun, kuliner malam Banjarmasin, wisata malam Banjarmasin.
-        </p>
-        <p>
-          Banjarmasin tourism guide, South Kalimantan travel, Indonesian river city, floating market Indonesia, proboscis monkey sanctuary, Banjar culture, traditional fabric Sasirangan.
-        </p>
-        <a href="https://www.visitbanjarmasin.id/" tabIndex="-1">Wisata Banjarmasin</a>
-        <a href="https://www.visitbanjarmasin.id/en" tabIndex="-1">Banjarmasin Tourism</a>
-        <a href="https://www.visitbanjarmasin.id/kuliner" tabIndex="-1">Kuliner Banjarmasin</a>
-        <a href="https://www.visitbanjarmasin.id/budaya" tabIndex="-1">Budaya Banjarmasin</a>
-        <a href="https://www.visitbanjarmasin.id/wisata" tabIndex="-1">Destinasi Wisata Banjarmasin</a>
-        
-        {/* PSEO Hidden Links for Indexing Juice */}
-        <a href="https://www.visitbanjarmasin.id/explore/hotel-murah-di-banjarmasin-tengah" tabIndex="-1">Hotel Murah di Banjarmasin Tengah</a>
-        <a href="https://www.visitbanjarmasin.id/explore/wisata-kuliner-di-banjarmasin-selatan" tabIndex="-1">Wisata Kuliner di Banjarmasin Selatan</a>
-        <a href="https://www.visitbanjarmasin.id/explore/tempat-nongkrong-di-kayutangi" tabIndex="-1">Tempat Nongkrong di Kayutangi</a>
-        <a href="https://www.visitbanjarmasin.id/explore/sewa-mobil-di-banjarmasin-utara" tabIndex="-1">Sewa Mobil di Banjarmasin Utara</a>
-        <a href="https://www.visitbanjarmasin.id/explore/tempat-wisata-di-lok-baintan" tabIndex="-1">Tempat Wisata di Lok Baintan</a>
       </div>
     </footer>
   );

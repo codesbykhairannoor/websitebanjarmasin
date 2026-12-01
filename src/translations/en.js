@@ -37,7 +37,7 @@ export const en = {
     tooltipAudioMenu: "Select Audio Soundscape"
   },
   footer: {
-    description: "Official Portal for Tourism & Culture Exploration of Lambung Mangkurat Land. Providing unlimited travel guides in the City of a Thousand Rivers.",
+    description: "Independent Portal for Tourism & Culture Exploration of Lambung Mangkurat Land. Providing comprehensive travel guides in the City of a Thousand Rivers.",
     mascotTitle: "Accompanied by Bekantan Mascot",
     mascotSub: "Active 24 Hours at Martapura River Siring",
     sectionTravel: "Taste Exploration",
@@ -48,8 +48,8 @@ export const en = {
       police: "👮‍♂️ Polairud Siring",
       hospital: "🏥 RSUD Ulin"
     },
-    address: "📍 City Hall: Jl. RE Martadinata No.1, Central Banjarmasin, South Kalimantan.",
-    copyright: "© 2026 Banjarmasin City Government & Tourism Community. All rights reserved."
+    address: "📍 Tourism Hub: Siring Martapura Riverfront, Central Banjarmasin, South Kalimantan.",
+    copyright: "© 2026 Visit Banjarmasin — Independent Travel Guide (Not an Official Government Website)."
   },
   assistant: {
     welcome: "Hello friend! I am Banjar Virtual Guide 🧭✨ Ready to guide you in exploring legendary culinary delights, river cruise tours, BRT bus routes, or the history of 1526. Anything you would like to ask?",

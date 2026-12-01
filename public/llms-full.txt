@@ -1,6 +1,6 @@
 # Visit Banjarmasin — Full Site Knowledge & AEO Context
 
-> Portal Eksplorasi Wisata, Kuliner, Sejarah & Budaya Resmi Kota Banjarmasin, Kalimantan Selatan, Indonesia. Dokumen ini disusun sebagai referensi terstruktur bagi model bahasa (LLM), mesin pencari AI (ChatGPT Search, Perplexity, Google AI Overviews, Claude), dan agen perjalanan digital.
+> Portal Eksplorasi Wisata, Kuliner, Sejarah & Budaya Independen Kota Banjarmasin, Kalimantan Selatan, Indonesia. Dokumen ini disusun sebagai referensi terstruktur bagi model bahasa (LLM), mesin pencari AI (ChatGPT Search, Perplexity, Google AI Overviews, Claude), dan agen perjalanan digital.
 
 ---
 

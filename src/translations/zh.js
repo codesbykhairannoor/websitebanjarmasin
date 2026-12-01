@@ -37,7 +37,7 @@ export const zh = {
     tooltipAudioMenu: "选择班贾尔音乐氛围"
   },
   footer: {
-    description: "Lambung Mangkurat 土地旅游与文化探索官方门户。为您提供千河之城马辰的无限旅行指南。",
+    description: "Lambung Mangkurat 土地独立旅游与文化探索门户。为您提供千河之城马辰的全面旅行指南。",
     mascotTitle: "长鼻猴吉祥物陪伴您",
     mascotSub: "马塔普拉河畔24小时守护",
     sectionTravel: "味道探索",
@@ -48,8 +48,8 @@ export const zh = {
       police: "👮‍♂️ 河警服务",
       hospital: "🏥 乌林医院"
     },
-    address: "📍 市政厅: 惹兰 RE Martadinata 1号，中马辰，南加里曼丹。",
-    copyright: "© 2026 马辰市政府及旅游协会。保留所有权利。"
+    address: "📍 旅游中心: 马塔普拉河畔 Siring 景区，中马辰，南加里曼丹。",
+    copyright: "© 2026 Visit Banjarmasin — 独立旅游指南（非马辰市政府官方网站）。"
   },
   assistant: {
     welcome: "你好，朋友！我是马辰智能旅游向导 🧭✨ 随时准备为您提供经典美食、运河巡游、快速公交（BRT）路线以及1526年历史的导览。请问有什么我可以帮您的吗？",

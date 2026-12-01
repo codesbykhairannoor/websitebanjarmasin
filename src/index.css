@@ -14,7 +14,7 @@
   --river-teal-light: #33C3B3;
   --glass-river: rgba(255, 255, 255, 0.06);
   --glass-border: rgba(244, 192, 56, 0.22);
-  
+
   --text-main: #F8FAFC;
   --text-muted: #94A3B8;
   --card-bg: rgba(15, 28, 48, 0.75);
@@ -56,6 +56,7 @@ img {
 .hide-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
 .hide-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -67,27 +68,32 @@ img {
   width: 5px;
   height: 5px;
 }
+
 .wadai-scroll::-webkit-scrollbar-track,
 .custom-scrollbar::-webkit-scrollbar-track {
   background: rgba(255, 255, 255, 0.04);
   border-radius: 10px;
 }
+
 .wadai-scroll::-webkit-scrollbar-thumb,
 .custom-scrollbar::-webkit-scrollbar-thumb {
   background: rgba(244, 192, 56, 0.4);
   border-radius: 10px;
 }
+
 .wadai-scroll::-webkit-scrollbar-thumb:hover,
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background: rgba(244, 192, 56, 0.8);
 }
+
 .wadai-scroll,
 .custom-scrollbar {
   scrollbar-width: thin;
   scrollbar-color: rgba(244, 192, 56, 0.4) rgba(255, 255, 255, 0.04);
 }
 
-html, body {
+html,
+body {
   width: 100%;
   max-width: 100vw;
   overflow-x: hidden;
@@ -145,7 +151,12 @@ section {
   will-change: auto;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
   color: var(--text-main);
   font-weight: 700;

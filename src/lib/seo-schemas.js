@@ -128,7 +128,7 @@ export function getHomeSchemas(lang = "id") {
         "url": BASE_URL,
         "name": "Visit Banjarmasin",
         "inLanguage": LANG_MAP[lang] || "id-ID",
-        "description": "Portal Eksplorasi Wisata, Kuliner, Sejarah & Budaya Resmi Kota Banjarmasin — Kota Seribu Sungai.",
+        "description": "Portal Eksplorasi Wisata, Kuliner, Sejarah & Budaya Independen Kota Banjarmasin — Kota Seribu Sungai.",
         "publisher": { "@id": `${BASE_URL}/#organization` },
         "potentialAction": [
           {
@@ -144,7 +144,7 @@ export function getHomeSchemas(lang = "id") {
       {
         "@type": "Organization",
         "@id": `${BASE_URL}/#organization`,
-        "name": "Visit Banjarmasin — Pemerintah Kota Banjarmasin",
+        "name": "Visit Banjarmasin",
         "url": BASE_URL,
         "logo": {
           "@type": "ImageObject",
