@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from 'react';
+import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
@@ -56,8 +57,10 @@ export default function Budaya() {
   }));
 
   const festivalMeta = [
-    { url: 'https://banjarmasinkota.go.id/' },
-    { url: 'https://banjarmasinkota.go.id/' }
+    { url: getHref('/blog/festival-pasar-terapung-kalender-event-banjarmasin') },
+    { url: getHref('/blog/festival-pasar-terapung-kalender-event-banjarmasin') },
+    { url: getHref('/blog/festival-pasar-terapung-kalender-event-banjarmasin') },
+    { url: getHref('/blog/festival-pasar-terapung-kalender-event-banjarmasin') },
   ];
   const translatedFestival = tLocal('festivalResmiData') || [];
   const [festivalResmiData, setFestivalResmiData] = useState(
@@ -336,8 +339,8 @@ export default function Budaya() {
                   key={motif.id}
                   onClick={() => setActiveMotif(motif)}
                   className={`flex-shrink-0 snap-start text-left p-4 rounded-2xl border transition-all duration-200 flex items-center justify-between min-w-[220px] lg:min-w-0 ${isSelected
-                      ? 'bg-[var(--card-bg)] border-[#F4C038] shadow-md scale-[1.01]'
-                      : 'bg-transparent border-[var(--glass-border)] opacity-70 hover:opacity-100 hover:translate-x-1'
+                    ? 'bg-[var(--card-bg)] border-[#F4C038] shadow-md scale-[1.01]'
+                    : 'bg-transparent border-[var(--glass-border)] opacity-70 hover:opacity-100 hover:translate-x-1'
                     }`}
                 >
                   <div className="flex items-center gap-3">
@@ -452,40 +455,40 @@ export default function Budaya() {
           </div>
         </div>
 
-      {/* 3D Museum CTA Banner */}
-      <div className="max-w-[1240px] mx-auto px-4 mt-12 mb-8">
-        <div className="bg-gradient-to-r from-slate-900 to-[#091422] border border-[#33C3B3]/30 rounded-3xl p-8 md:p-12 relative overflow-hidden group shadow-2xl">
-          <div className="absolute inset-0 bg-[url('/budaya/motif_gigi_haruan.webp')] opacity-5 mix-blend-screen bg-cover bg-center transition-transform duration-700 group-hover:scale-110" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#00A896]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-          
-          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
-            <div className="text-center md:text-left max-w-xl">
-              <span className="inline-block px-3 py-1 rounded-full bg-[#F4C038]/10 border border-[#F4C038]/30 text-[#F4C038] text-[10px] font-black uppercase tracking-widest mb-4">
-                🚀 {language === 'en' ? 'New Virtual Tour' : 'Tur Virtual Baru'}
-              </span>
-              <h3 className="text-3xl md:text-4xl font-black text-white font-heading mb-3">
-                Banjarmasin <span className="text-[#33C3B3]">Virtual Tour 3D</span>
-              </h3>
-              <p className="text-slate-300 text-sm leading-relaxed font-body">
-                {language === 'en'
-                  ? 'Step into a fully immersive 3D virtual museum. Explore the landmark, interact with traditional motifs, and experience our culture in the Metaverse.'
-                  : 'Masuk ke dalam museum virtual 3D yang imersif. Jelajahi landmark ikonik Banjarmasin, berinteraksi dengan pameran, dan rasakan perpaduan budaya serta teknologi modern.'}
-              </p>
+        {/* 3D Museum CTA Banner */}
+        <div className="max-w-[1240px] mx-auto px-4 mt-12 mb-8">
+          <div className="bg-gradient-to-r from-slate-900 to-[#091422] border border-[#33C3B3]/30 rounded-3xl p-8 md:p-12 relative overflow-hidden group shadow-2xl">
+            <div className="absolute inset-0 bg-[url('/budaya/motif_gigi_haruan.webp')] opacity-5 mix-blend-screen bg-cover bg-center transition-transform duration-700 group-hover:scale-110" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#00A896]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+
+            <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+              <div className="text-center md:text-left max-w-xl">
+                <span className="inline-block px-3 py-1 rounded-full bg-[#F4C038]/10 border border-[#F4C038]/30 text-[#F4C038] text-[10px] font-black uppercase tracking-widest mb-4">
+                  🚀 {language === 'en' ? 'New Virtual Tour' : 'Tur Virtual Baru'}
+                </span>
+                <h3 className="text-3xl md:text-4xl font-black text-white font-heading mb-3">
+                  Banjarmasin <span className="text-[#33C3B3]">Virtual Tour 3D</span>
+                </h3>
+                <p className="text-slate-300 text-sm leading-relaxed font-body">
+                  {language === 'en'
+                    ? 'Step into a fully immersive 3D virtual museum. Explore the landmark, interact with traditional motifs, and experience our culture in the Metaverse.'
+                    : 'Masuk ke dalam museum virtual 3D yang imersif. Jelajahi landmark ikonik Banjarmasin, berinteraksi dengan pameran, dan rasakan perpaduan budaya serta teknologi modern.'}
+                </p>
+              </div>
+
+              <a
+                href={getHref('/culture-verse')}
+                className="relative overflow-hidden px-8 py-4 bg-[#33C3B3] hover:bg-[#2AA395] text-white font-black rounded-2xl transition-all hover:scale-105 hover:shadow-[0_0_30px_rgba(51,195,179,0.4)] flex items-center gap-3 group"
+              >
+                <span className="relative z-10">{language === 'en' ? 'Enter 3D Museum' : 'Masuk Museum 3D'}</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="relative z-10 transition-transform group-hover:translate-x-1">
+                  <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
             </div>
-            
-            <a 
-              href={getHref('/culture-verse')}
-              className="relative overflow-hidden px-8 py-4 bg-[#33C3B3] hover:bg-[#2AA395] text-white font-black rounded-2xl transition-all hover:scale-105 hover:shadow-[0_0_30px_rgba(51,195,179,0.4)] flex items-center gap-3 group"
-            >
-              <span className="relative z-10">{language === 'en' ? 'Enter 3D Museum' : 'Masuk Museum 3D'}</span>
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="relative z-10 transition-transform group-hover:translate-x-1">
-                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-              </svg>
-            </a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
       {/* =========================================================================
           SECTION 2: SENI PERTUNJUKAN & TRADISI BANJAR (Grid 3 kolom, mobile 1 kolom)
@@ -629,8 +632,8 @@ export default function Budaya() {
                   key={pin.id}
                   onClick={() => setActivePin(pin)}
                   className={`text-[11px] font-bold px-3 py-1.5 rounded-xl border flex-shrink-0 transition-all ${activePin.id === pin.id
-                      ? 'bg-[#F4C038] text-[#091422] border-[#F4C038] shadow-sm'
-                      : 'bg-transparent text-[var(--text-muted)] border-[var(--glass-border)] hover:border-[#33C3B3]'
+                    ? 'bg-[#F4C038] text-[#091422] border-[#F4C038] shadow-sm'
+                    : 'bg-transparent text-[var(--text-muted)] border-[var(--glass-border)] hover:border-[#33C3B3]'
                     }`}
                 >
                   📍 {pin.title.split(' ')[0]}
@@ -682,15 +685,24 @@ export default function Budaya() {
                   </div>
 
                   <div className="pt-4 border-t border-[var(--glass-border)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                    <span className="text-[11px] font-bold text-[#33C3B3]">🌐 {fest.portalName}</span>
-                    <a
-                      href={fest.url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="w-full sm:w-auto text-center bg-[#F4C038] text-[#091422] text-xs font-black px-5 py-2.5 rounded-xl hover:bg-amber-400 transition-all shadow flex items-center justify-center gap-1.5"
-                    >
-                      {tLocal('visitPortal')}
-                    </a>
+                    <span className="text-[11px] font-bold text-[#33C3B3]">🗓️ {fest.portalName}</span>
+                    {fest.url && fest.url.startsWith('/') ? (
+                      <Link
+                        href={fest.url}
+                        className="w-full sm:w-auto text-center bg-[#F4C038] text-[#091422] text-xs font-black px-5 py-2.5 rounded-xl hover:bg-amber-400 transition-all shadow flex items-center justify-center gap-1.5"
+                      >
+                        {tLocal('visitPortal')}
+                      </Link>
+                    ) : (
+                      <a
+                        href={fest.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="w-full sm:w-auto text-center bg-[#F4C038] text-[#091422] text-xs font-black px-5 py-2.5 rounded-xl hover:bg-amber-400 transition-all shadow flex items-center justify-center gap-1.5"
+                      >
+                        {tLocal('visitPortal')}
+                      </a>
+                    )}
                   </div>
                 </div>
               ))}

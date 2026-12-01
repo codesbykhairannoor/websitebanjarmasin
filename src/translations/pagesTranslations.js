@@ -31,7 +31,7 @@ export const pagesTranslations = {
       section4TitleSpan: "Komunitas Budaya",
       section4Desc: "Kunjungi portal resmi dan galeri digital para seniman serta pengrajin untuk mengenal lebih dekat warisan kebanggaan Banjarmasin.",
       festivalsTitle: "🎉 Festival Budaya Tahunan Kota Banjarmasin",
-      visitPortal: "Kunjungi Portal Resmi ➔",
+      visitPortal: "Lihat Info Acara ➔",
       communitiesTitle: "🎨 Komunitas Seniman & Pengrajin Wastra",
       sasiranganData: [
         { id: 'bayam', name: 'Motif Bayam Raja', colorName: 'Kuning Kunyit (Kurkuma)', filosofi: 'Lambang kebangsawanan dan kepemimpinan luhur. Dahulu diperuntukkan khusus bagi sultan dan kaum bangsawan Banjar.', penyembuhan: 'Secara filosofis batatamba digunakan sebagai terapi ketenangan jiwa dan pengusir energi negatif.', proses: 'Diikat presisi dengan teknik jelujur, lalu dicelup rebusan akar kuning dan kunyit alami.' },
@@ -700,7 +700,7 @@ export const pagesTranslations = {
       section4TitleSpan: "Cultural Communities",
       section4Desc: "Visit official portals and digital galleries of artists and craftsmen to know more about Banjarmasin's pride heritage.",
       festivalsTitle: "🎉 Banjarmasin Annual Cultural Festivals",
-      visitPortal: "Visit Official Portal ➔",
+      visitPortal: "View Event Info ➔",
       communitiesTitle: "🎨 Artisans & Performing Arts Communities",
       sasiranganData: [
         { id: 'bayam', name: 'Bayam Raja Motif', colorName: 'Turmeric Yellow (Curcuma)', filosofi: 'Symbol of nobility and noble leadership. Formerly reserved exclusively for the Sultan and royalty.', penyembuhan: 'Philosophically used in healing (batatamba) as therapy for peace of mind and repelling negative energy.', proses: 'Precisely tied with stitching techniques, then dyed in curcuma and natural root extracts.' },
@@ -1381,7 +1381,7 @@ export const pagesTranslations = {
       section4TitleSpan: "Komuniti Budaya",
       section4Desc: "Layari portal rasmi dan galeri digital para seniman serta pengrajin untuk mengenali lebih dekat warisan kebanggaan Banjarmasin.",
       festivalsTitle: "🎉 Festival Budaya Tahunan Kota Banjarmasin",
-      visitPortal: "Layari Portal Rasmi ➔",
+      visitPortal: "Lihat Info Acara ➔",
       communitiesTitle: "🎨 Komuniti Pengrajin & Seni Pertunjukan",
       sasiranganData: [
         { id: 'bayam', name: 'Motif Bayam Raja', colorName: 'Kuning Kunyit (Kunyit)', filosofi: 'Lambang kebangsawanan dan kepimpinan luhur. Dahulu dikhas bagi sultan dan bangsawan Banjar.', penyembuhan: 'Secara falsafah digunakan dalam penyembuhan (batatamba) untuk ketenangan jiwa.', proses: 'Diikat teliti dan dicelup dalam rebusan kunyit alami.' },
@@ -2059,7 +2059,7 @@ export const pagesTranslations = {
       section4TitleSpan: "文化社群",
       section4Desc: "访问官方门户网站以及艺术家与手工艺人的数字画廊，近距离了解马辰的骄傲遗产。",
       festivalsTitle: "🎉 马辰年度文化节",
-      visitPortal: "访问官方网站 ➔",
+      visitPortal: "查看活动详情 ➔",
       communitiesTitle: "🎨 手工艺人与表演艺术社群",
       sasiranganData: [
         { id: 'bayam', name: '御叶图案 (Bayam Raja)', colorName: '姜黄 (Kurkuma)', filosofi: '贵族与提倡领导力的象征。过去专供苏丹和马辰贵族使用。', penyembuhan: '哲学上用于巴塔塔姆巴（Batatamba）治疗，作为心灵宁静和驱逐负能量磁场的疗法。', proses: '用缝扎技艺精确定位捆扎，然后浸入姜黄和天然植物根茎提取液中煮染。' },

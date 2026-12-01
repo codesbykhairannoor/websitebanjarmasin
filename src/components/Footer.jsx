@@ -13,10 +13,10 @@ export default function Footer() {
       <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-[#F4C038]/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 py-16 relative z-10">
-        
+
         {/* Main Footer Grid (4 Columns) */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12 border-b border-[var(--glass-border)]">
-          
+
           {/* Col 1: Brand & Mascot Story (4 cols) */}
           <div className="lg:col-span-4 space-y-4">
             <Link href={getHref('/')} className="inline-flex items-center gap-2 sm:gap-2.5 font-heading text-2xl sm:text-3xl font-black tracking-tight">

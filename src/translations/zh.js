@@ -30,7 +30,7 @@ export const zh = {
     themeDark: "🌙 暗黑",
     playAudio: "播放",
     pauseAudio: "暂停"
-,
+    ,
     tooltipTheme: "切换主题",
     tooltipLang: "选择语言",
     tooltipAudio: "播放 / 暂停音频",

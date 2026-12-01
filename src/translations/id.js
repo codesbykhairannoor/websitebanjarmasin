@@ -30,7 +30,7 @@ export const id = {
     themeDark: "🌙 Gelap",
     playAudio: "Putar",
     pauseAudio: "Jeda"
-,
+    ,
     tooltipTheme: "Ubah Tema",
     tooltipLang: "Pilih Bahasa",
     tooltipAudio: "Putar / Jeda Audio",

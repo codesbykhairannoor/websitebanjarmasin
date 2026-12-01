@@ -4,6 +4,7 @@ import path from "path";
 import Navbar from "../../../components/Navbar";
 import Footer from "../../../components/Footer";
 import BlogListClient from "./BlogListClient";
+import { BASE_URL, buildUrl, getBreadcrumbSchema } from "../../../lib/seo-schemas";
 
 async function getBlogs() {
   try {
@@ -55,9 +56,31 @@ export async function generateMetadata({ params }) {
 export default async function BlogListPage({ params }) {
   const { lang } = await params;
   const blogs = await getBlogs();
+  const listSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Blog & Artikel Visit Banjarmasin",
+    "url": buildUrl(lang, "/blog"),
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": blogs.map((b, idx) => ({
+        "@type": "ListItem",
+        "position": idx + 1,
+        "url": buildUrl(lang, `/blog/${b.slug}`),
+        "name": b.title[lang] || b.title.id,
+        "image": b.image ? `${BASE_URL}${b.image}` : undefined,
+      })),
+    },
+  };
+  const breadcrumbSchema = getBreadcrumbSchema(lang, [
+    { name: "Home", path: "" },
+    { name: "Blog", path: "/blog" },
+  ]);
 
   return (
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] flex flex-col">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(listSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar />
       <BlogListClient blogs={blogs} lang={lang} />
       <Footer />

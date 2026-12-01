@@ -30,7 +30,7 @@ export const ms = {
     themeDark: "🌙 Gelap",
     playAudio: "Mainkan",
     pauseAudio: "Jeda"
-,
+    ,
     tooltipTheme: "Tukar Tema",
     tooltipLang: "Pilih Bahasa",
     tooltipAudio: "Main / Jeda Audio",

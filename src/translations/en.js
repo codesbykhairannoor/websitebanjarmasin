@@ -30,7 +30,7 @@ export const en = {
     themeDark: "🌙 Dark",
     playAudio: "Play",
     pauseAudio: "Pause"
-,
+    ,
     tooltipTheme: "Toggle Theme",
     tooltipLang: "Select Language",
     tooltipAudio: "Play / Pause Audio",

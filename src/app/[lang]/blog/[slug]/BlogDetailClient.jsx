@@ -1,29 +1,35 @@
 "use client";
-import React from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { useLanguage } from "../../../../context/LanguageContext";
 
 const labels = {
-  id: { back: "← Kembali ke Blog", readAlso: "✦ BACA JUGA", by: "Oleh Tim Redaksi", share: "Bagikan Artikel Ini" },
-  en: { back: "← Back to Blog", readAlso: "✦ READ ALSO", by: "By Editorial Team", share: "Share This Article" },
-  ms: { back: "← Kembali ke Blog", readAlso: "✦ BACA JUGA", by: "Oleh Pasukan Editorial", share: "Kongsi Artikel Ini" },
-  zh: { back: "← 返回博客", readAlso: "✦ 相关阅读", by: "编辑团队", share: "分享此文章" },
+  id: { back: "Kembali ke Blog", home: "Beranda", readAlso: "✦ BACA JUGA", by: "Tim Redaksi Visit Banjarmasin", share: "Bagikan Artikel Ini", toc: "Daftar Isi", minRead: "menit baca", copy: "📋 Salin Link", copied: "✓ Tersalin!" },
+  en: { back: "Back to Blog", home: "Home", readAlso: "✦ READ ALSO", by: "Visit Banjarmasin Editorial", share: "Share This Article", toc: "Table of Contents", minRead: "min read", copy: "📋 Copy Link", copied: "✓ Copied!" },
+  ms: { back: "Kembali ke Blog", home: "Utama", readAlso: "✦ BACA JUGA", by: "Pasukan Editorial Visit Banjarmasin", share: "Kongsi Artikel Ini", toc: "Isi Kandungan", minRead: "minit baca", copy: "📋 Salin Pautan", copied: "✓ Disalin!" },
+  zh: { back: "返回博客", home: "首页", readAlso: "✦ 相关阅读", by: "Visit Banjarmasin 编辑团队", share: "分享此文章", toc: "文章目录", minRead: "分钟阅读", copy: "📋 复制链接", copied: "✓ 已复制!" },
 };
 
 function renderContent(content) {
+  let sectionIdx = 0;
   return content.split("\n").map((line, idx) => {
-    if (!line.trim()) return <div key={idx} className="h-4" />;
+    if (!line.trim()) return <div key={idx} className="h-3" />;
     if (line.startsWith("## ")) {
+      const id = `section-${sectionIdx++}`;
       return (
-        <h2 key={idx} className="text-2xl sm:text-3xl font-black font-heading mt-12 mb-4 text-[#33C3B3] flex items-center gap-3 before:content-[''] before:w-1 before:h-7 before:bg-[#33C3B3] before:rounded-full">
+        <h2
+          id={id}
+          key={idx}
+          className="scroll-mt-28 text-2xl sm:text-3xl font-black font-heading mt-10 mb-4 text-[#33C3B3] flex items-center gap-3 before:content-[''] before:w-1 before:h-7 before:bg-[#33C3B3] before:rounded-full"
+        >
           {line.replace("## ", "")}
         </h2>
       );
     }
     if (line.startsWith("# ")) {
       return (
-        <h2 key={idx} className="text-3xl sm:text-4xl font-black font-heading mt-12 mb-5 text-[#F4C038]">
+        <h2 key={idx} className="text-3xl sm:text-4xl font-black font-heading mt-10 mb-5 text-[#F4C038]">
           {line.replace("# ", "")}
         </h2>
       );
@@ -50,7 +56,7 @@ function renderContent(content) {
     return (
       <p
         key={idx}
-        className="text-[var(--text-muted)] text-base sm:text-lg leading-[1.9] mb-5"
+        className="text-[var(--text-muted)] text-base sm:text-lg leading-[1.85] mb-5"
         dangerouslySetInnerHTML={{ __html: withBold }}
       />
     );
@@ -62,8 +68,34 @@ export default function BlogDetailClient({ blog, otherBlogs, lang }) {
   const currentLang = language || lang || "id";
   const L = labels[currentLang] || labels.id;
 
+  const [progress, setProgress] = useState(0);
+  const [copied, setCopied] = useState(false);
+
   const title = blog.title[currentLang] || blog.title.id;
   const content = blog.content[currentLang] || blog.content.id;
+
+  const headings = useMemo(() => {
+    return content
+      .split("\n")
+      .filter((line) => line.startsWith("## "))
+      .map((line, i) => ({ id: `section-${i}`, text: line.replace("## ", "") }));
+  }, [content]);
+
+  const readMins = useMemo(() => {
+    const words = content.trim().split(/\s+/).length;
+    return Math.max(2, Math.ceil(words / 180));
+  }, [content]);
+
+  useEffect(() => {
+    const onScroll = () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (docHeight > 0) {
+        setProgress(Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)));
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const formatDate = (dateStr) => {
     try {
@@ -76,38 +108,61 @@ export default function BlogDetailClient({ blog, otherBlogs, lang }) {
     }
   };
 
-  const shareUrl = typeof window !== "undefined" ? window.location.href : "";
+  const shareUrl = typeof window !== "undefined" ? window.location.href : `https://www.visitbanjarmasin.id/blog/${blog.slug}`;
+
+  const handleCopy = () => {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(shareUrl);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    }
+  };
 
   return (
     <div className="flex-1 pt-28 pb-24 px-4">
+      {/* Reading Progress Bar */}
+      <div className="fixed top-0 left-0 w-full h-1 z-50 bg-transparent pointer-events-none">
+        <div
+          className="h-full bg-gradient-to-r from-[#33C3B3] to-[#F4C038] transition-[width] duration-150"
+          style={{ width: `${progress}%` }}
+        />
+      </div>
+
       <div className="max-w-4xl mx-auto">
-        {/* Back Link */}
-        <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }}>
+        {/* Breadcrumb + Back Link (Single clean arrow) */}
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
           <Link
-            href={getHref('/blog')}
-            className="inline-flex items-center gap-2 text-[#33C3B3] font-bold text-sm hover:gap-4 transition-all duration-300 mb-10 group"
+            href={getHref("/blog")}
+            className="inline-flex items-center gap-2 text-[#33C3B3] font-bold text-sm hover:gap-3 transition-all duration-300 group"
           >
             <span className="group-hover:-translate-x-1 transition-transform">←</span>
             {L.back}
           </Link>
-        </motion.div>
+          <nav className="text-xs text-[var(--text-muted)] flex items-center gap-2" aria-label="Breadcrumb">
+            <Link href={getHref("/")} className="hover:text-[#F4C038] transition-colors">{L.home}</Link>
+            <span>/</span>
+            <Link href={getHref("/blog")} className="hover:text-[#F4C038] transition-colors">Blog</Link>
+          </nav>
+        </div>
 
         {/* Article Header */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="mb-10"
+          transition={{ duration: 0.5 }}
+          className="mb-8"
         >
-          <div className="flex flex-wrap items-center gap-3 mb-5">
+          <div className="flex flex-wrap items-center gap-3 mb-4">
             <span className="px-3 py-1 rounded-full bg-[#33C3B3]/10 border border-[#33C3B3]/30 text-[#33C3B3] text-xs font-bold">
               📰 Blog
             </span>
-            <span className="text-[var(--text-muted)] text-sm">{formatDate(blog.date)}</span>
+            <span className="text-[var(--text-muted)] text-xs sm:text-sm">{formatDate(blog.date)}</span>
+            <span className="text-[var(--text-muted)] text-xs">·</span>
+            <span className="text-[var(--text-muted)] text-xs sm:text-sm">⏱️ {readMins} {L.minRead}</span>
             <span className="text-[var(--text-muted)] text-xs">·</span>
             <span className="text-[var(--text-muted)] text-xs">{L.by}</span>
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black font-heading leading-tight mb-6">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black font-heading leading-tight mb-4">
             {title}
           </h1>
         </motion.div>
@@ -115,10 +170,10 @@ export default function BlogDetailClient({ blog, otherBlogs, lang }) {
         {/* Hero Image */}
         {blog.image && (
           <motion.div
-            initial={{ opacity: 0, scale: 0.98 }}
+            initial={{ opacity: 0, scale: 0.99 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.7, delay: 0.2 }}
-            className="relative w-full rounded-3xl overflow-hidden mb-14 shadow-2xl border border-[var(--glass-border)] aspect-[16/7]"
+            transition={{ duration: 0.6 }}
+            className="relative w-full rounded-3xl overflow-hidden mb-10 shadow-2xl border border-[var(--glass-border)] aspect-[16/8]"
           >
             <img
               src={blog.image}
@@ -129,20 +184,35 @@ export default function BlogDetailClient({ blog, otherBlogs, lang }) {
           </motion.div>
         )}
 
+        {/* Table of Contents (AEO & UX Jump Links) */}
+        {headings.length > 1 && (
+          <div className="mb-10 p-5 rounded-2xl bg-[var(--card-bg)] border border-[var(--glass-border)]">
+            <p className="text-xs font-black uppercase tracking-widest text-[#F4C038] mb-3">{L.toc}</p>
+            <ul className="space-y-2">
+              {headings.map((h) => (
+                <li key={h.id}>
+                  <a
+                    href={`#${h.id}`}
+                    className="text-sm text-[var(--text-muted)] hover:text-[#33C3B3] transition-colors flex items-center gap-2"
+                  >
+                    <span className="text-[#33C3B3]">•</span>
+                    <span>{h.text}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
         {/* Article Content */}
-        <motion.article
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="mb-16"
-        >
+        <article className="mb-14">
           {renderContent(content)}
-        </motion.article>
+        </article>
 
         {/* Share Bar */}
         <div className="p-6 rounded-2xl bg-[var(--card-bg)] border border-[var(--glass-border)] flex flex-col sm:flex-row items-center justify-between gap-4 mb-16">
           <p className="font-bold text-[var(--text-main)]">{L.share}</p>
-          <div className="flex gap-3">
+          <div className="flex flex-wrap gap-3">
             <a
               href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(title)}`}
               target="_blank"
@@ -160,10 +230,11 @@ export default function BlogDetailClient({ blog, otherBlogs, lang }) {
               WhatsApp
             </a>
             <button
-              onClick={() => { if (navigator.clipboard) navigator.clipboard.writeText(shareUrl); }}
-              className="px-4 py-2 rounded-xl bg-[var(--glass-border)] text-[var(--text-muted)] text-xs font-bold hover:text-[var(--text-main)] transition-all"
+              type="button"
+              onClick={handleCopy}
+              className="px-4 py-2 rounded-xl bg-[var(--glass-border)] text-[var(--text-main)] text-xs font-bold hover:border-[#33C3B3] transition-all"
             >
-              📋 Copy
+              {copied ? L.copied : L.copy}
             </button>
           </div>
         </div>
@@ -186,6 +257,7 @@ export default function BlogDetailClient({ blog, otherBlogs, lang }) {
                         <img
                           src={b.image}
                           alt={t}
+                          loading="lazy"
                           className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                         />
                       ) : (

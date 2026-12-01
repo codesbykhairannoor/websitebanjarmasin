@@ -20,56 +20,75 @@ export async function generateStaticParams() {
   return [{ lang: 'id' }, { lang: 'en' }, { lang: 'ms' }, { lang: 'zh' }];
 }
 
-export const metadata = {
-  metadataBase: new URL("https://www.visitbanjarmasin.id"),
-  title: "Visit Banjarmasin | Portal Eksplorasi Wisata & Budaya Kota Seribu Sungai",
-  description: "Explore Banjarmasin City! Your comprehensive guide to BRT routes, river cruise destinations, Banjar Soto culinary, Sasirangan culture, and Smart City Interactive Map.",
-  keywords: "banjarmasin tourism, city of a thousand rivers, siring tendean, lok baintan floating market, soto banjar, proboscis monkey, south kalimantan, wisata banjarmasin",
+export async function generateMetadata({ params }) {
+  const { lang } = await params;
+  const ogLocales = { id: "id_ID", en: "en_US", ms: "ms_MY", zh: "zh_CN" };
+  const titles = {
+    id: "Visit Banjarmasin | Portal Eksplorasi Wisata & Budaya Kota Seribu Sungai",
+    en: "Visit Banjarmasin | Tourism & Cultural Exploration Portal",
+    ms: "Visit Banjarmasin | Portal Penerokaan Pelancongan & Budaya",
+    zh: "Visit Banjarmasin | 探索千河之城班贾尔马辛旅游与文化",
+  };
+  const descriptions = {
+    id: "Jelajahi Kota Banjarmasin! Panduan lengkap rute BRT, destinasi susur sungai, kuliner Soto Banjar, budaya Sasirangan, dan Peta Interaktif Smart City.",
+    en: "Explore Banjarmasin City! Your comprehensive guide to BRT routes, river cruise destinations, Banjar Soto culinary, Sasirangan culture, and Smart City Interactive Map.",
+    ms: "Terokai Bandar Banjarmasin! Panduan lengkap laluan BRT, destinasi susur sungai, kulinari Soto Banjar, budaya Sasirangan, dan Peta Interaktif Bandar Pintar.",
+    zh: "探索班贾尔马辛市！BRT公交路线、游船观光、Soto Banjar美食、Sasirangan文化与智慧城市交互地图全面指南。",
+  };
 
-  robots: {
-    index: true,
-    follow: true,
-    nocache: false,
-    googleBot: {
+  const title = titles[lang] || titles.id;
+  const description = descriptions[lang] || descriptions.id;
+  const url = lang === "id" ? "https://www.visitbanjarmasin.id" : `https://www.visitbanjarmasin.id/${lang}`;
+
+  return {
+    metadataBase: new URL("https://www.visitbanjarmasin.id"),
+    title,
+    description,
+    keywords: "banjarmasin tourism, city of a thousand rivers, siring tendean, lok baintan floating market, soto banjar, proboscis monkey, south kalimantan, wisata banjarmasin",
+    robots: {
       index: true,
       follow: true,
-      noimageindex: false,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
-  },
-  openGraph: {
-    title: "Visit Banjarmasin | Tourism & Cultural Exploration Portal",
-    description: "Explore Banjarmasin City! Your comprehensive guide to BRT routes, river cruise destinations, Banjar Soto culinary, Sasirangan culture, and Smart City Interactive Map.",
-    url: "https://www.visitbanjarmasin.id",
-    siteName: "Visit Banjarmasin",
-    images: [
-      {
-        url: "/wisata/960px-Pasar_Terapung_Siring_Banj.webp",
-        width: 1200,
-        height: 630,
-        alt: "Visit Banjarmasin",
+      nocache: false,
+      googleBot: {
+        index: true,
+        follow: true,
+        noimageindex: false,
+        'max-video-preview': -1,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
       },
-    ],
-    locale: "id_ID",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Visit Banjarmasin | Tourism & Cultural Exploration Portal",
-    description: "Explore Banjarmasin City! Your comprehensive guide to BRT routes, river cruise destinations, Banjar Soto culinary, Sasirangan culture, and Smart City Interactive Map.",
-    images: ["/wisata/960px-Pasar_Terapung_Siring_Banj.webp"],
-  },
-
-  other: {
-    "theme-color": "#091422",
-    "geo.region": "ID-KS",
-    "geo.placename": "Banjarmasin",
-    "geo.position": "-3.316694;114.590111",
-    "ICBM": "-3.316694, 114.590111",
-  },
-};
+    },
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: "Visit Banjarmasin",
+      images: [
+        {
+          url: "/wisata/960px-Pasar_Terapung_Siring_Banj.webp",
+          width: 1200,
+          height: 630,
+          alt: "Visit Banjarmasin",
+        },
+      ],
+      locale: ogLocales[lang] || "id_ID",
+      type: "website",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/wisata/960px-Pasar_Terapung_Siring_Banj.webp"],
+    },
+    other: {
+      "theme-color": "#091422",
+      "geo.region": "ID-KS",
+      "geo.placename": "Banjarmasin",
+      "geo.position": "-3.316694;114.590111",
+      "ICBM": "-3.316694, 114.590111",
+    },
+  };
+}
 
 export const viewport = {
   width: "device-width",
