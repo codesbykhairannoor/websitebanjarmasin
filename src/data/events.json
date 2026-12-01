@@ -46,5 +46,53 @@
       "zh": "海洋节"
     },
     "date": "2026-09-24"
+  },
+  {
+    "id": "3",
+    "slug": "festival-pasar-terapung-kalender-event-banjarmasin",
+    "title": {
+      "id": "Tradisi Baayun Maulid Banjar",
+      "en": "Banjar Baayun Maulid Tradition",
+      "ms": "Tradisi Baayun Maulid Banjar",
+      "zh": "班贾尔 Baayun Maulid 传统仪式"
+    },
+    "desc": {
+      "id": "Ritual budaya khas Banjar setiap bulan Rabiul Awal berupa mengayun bayi hingga dewasa di ayunan berhias ketupat, janur, dan kain Sasirangan sambil melantunkan syair Maulid di Masjid Sultan Suriansyah.",
+      "en": "A distinctive Banjar cultural ritual held in Rabiul Awal, gently swinging children and elders in hammocks adorned with ketupat, coconut leaves, and Sasirangan cloth at Sultan Suriansyah Mosque.",
+      "ms": "Upacara budaya unik masyarakat Banjar setiap Rabiul Awal dengan mengayun kanak-kanak dalam buaian berhias ketupat dan kain Sasirangan di Masjid Sultan Suriansyah.",
+      "zh": "每年伊斯兰历三月举行的班贾尔独特文化仪式，人们在苏丹苏里安夏清真寺用粽子、椰叶和 Sasirangan 织物装饰摇篮并吟诵祝福歌谣。"
+    },
+    "portalName": "Masjid Sultan Suriansyah & Disbudporapar",
+    "tag": {
+      "id": "Tradisi Sakral",
+      "en": "Sacred Tradition",
+      "ms": "Tradisi Suci",
+      "zh": "神圣传统"
+    },
+    "date": "2026-08-26"
+  },
+  {
+    "id": "4",
+    "slug": "festival-pasar-terapung-kalender-event-banjarmasin",
+    "title": {
+      "id": "Pasar Wadai Ramadan Banjarmasin",
+      "en": "Banjarmasin Pasar Wadai Ramadan",
+      "ms": "Pasar Wadai Ramadan Banjarmasin",
+      "zh": "班贾尔马辛斋月传统糕点市集"
+    },
+    "desc": {
+      "id": "Festival kuliner tahunan selama bulan Ramadan di tepian Sungai Martapura yang menyajikan puluhan jenis kue tradisional Banjar seperti Ipau, Amparan Tatak, Bingka Kentang, dan Bingka Barandam.",
+      "en": "An annual Ramadan culinary market along the Martapura River offering dozens of authentic Banjar cakes including Ipau, Amparan Tatak, Bingka Kentang, and Bingka Barandam.",
+      "ms": "Bazar kulinari tahunan sepanjang bulan Ramadan di tepi Sungai Martapura yang menghimpunkan puluhan kuih tradisional Banjar seperti Ipau, Amparan Tatak, dan Bingka Barandam.",
+      "zh": "斋月期间在马塔普拉河畔举办的年度美食市集，汇集数十种地道班贾尔传统糕点，包括 Ipau、Amparan Tatak 与 Bingka Barandam。"
+    },
+    "portalName": "Portal Resmi Kota Banjarmasin",
+    "tag": {
+      "id": "Kuliner Musiman",
+      "en": "Seasonal Culinary",
+      "ms": "Kulinari Bermusim",
+      "zh": "季节美食"
+    },
+    "date": "2026-03-01"
   }
 ]

@@ -56,7 +56,9 @@ export const pagesTranslations = {
       ],
       festivalResmiData: [
         { title: 'Banjarmasin Sasirangan Festival (BSF)', desc: 'Ajang tahunan terbesar (edisi ke-8 pada 2024) yang digelar di kawasan Siring Menara Pandang & Duta Mall Banjarmasin. Menampilkan fashion show, pameran UMKM pengrajin, lomba desain motif, dan pawai basasirangan. Tercatat transaksi ekonomi kreatif mencapai Rp1,7 miliar.', portalName: 'Portal Resmi Kota Banjarmasin', tag: 'Festival Wastra' },
-        { title: 'Festival Jukung Hias Tanglong', desc: 'Festival tahunan resmi kota yang menampilkan ratusan perahu jukung tradisional yang dihias dengan lampu tanglong (lentera) indah dan diarak di Sungai Martapura pada malam hari. Menjadi agenda budaya unggulan Disbudporapar Kota Banjarmasin.', portalName: 'Disbudporapar Kota Banjarmasin', tag: 'Festival Bahari' }
+        { title: 'Festival Jukung Hias Tanglong', desc: 'Festival tahunan resmi kota yang menampilkan ratusan perahu jukung tradisional yang dihias dengan lampu tanglong (lentera) indah dan diarak di Sungai Martapura pada malam hari. Menjadi agenda budaya unggulan Disbudporapar Kota Banjarmasin.', portalName: 'Disbudporapar Kota Banjarmasin', tag: 'Festival Bahari' },
+        { title: 'Tradisi Baayun Maulid Banjar', desc: 'Ritual budaya unik setiap Rabiul Awal di Masjid Sultan Suriansyah berupa mengayun bayi hingga dewasa di ayunan berhias ketupat, janur, dan kain Sasirangan sambil melantunkan syair Maulid.', portalName: 'Masjid Sultan Suriansyah & Disbudporapar', tag: 'Tradisi Sakral' },
+        { title: 'Pasar Wadai Ramadan Banjarmasin', desc: 'Festival kuliner tahunan selama bulan Ramadan di tepian Sungai Martapura yang menyajikan puluhan jenis kue tradisional Banjar seperti Ipau, Amparan Tatak, Bingka Kentang, dan Bingka Barandam.', portalName: 'Portal Resmi Kota Banjarmasin', tag: 'Kuliner Musiman' }
       ],
       sanggarResmiData: [
         { name: 'Komunitas & Pengrajin Kampung Sasirangan', category: 'Pusat Kerajinan Wastra', location: 'Kampung Jelujur & Seberang Mesjid', desc: 'Pusat edukasi dan pelestarian pewarnaan kain Sasirangan autentik. Setelah BSF 2024, Kampung Jelujur diresmikan sebagai pusat mata rantai ekonomi kerajinan Sasirangan di Banjarmasin.', linkText: '📸/🎥 Eksplorasi Karya di Instagram' },
@@ -123,7 +125,9 @@ export const pagesTranslations = {
         { id: "masjid-suriansyah", title: "Masjid Sultan Suriansyah", tag: "Religi - Kuin Utara", location: "Kuin Utara, Banjarmasin Utara", badge: "Wisata Religi", desc: "Masjid bersejarah tertua di Kalimantan Selatan bergaya arsitektur tradisional Banjar dengan ukiran kaligrafi kayu ukir khas abadi." },
         { id: "rumah-adat-bubungan-tinggi", title: "Rumah Adat Bubungan Tinggi", tag: "Arsitektur - Banua Anyar", location: "Komplek Rumah Adat Banjar", badge: "Warisan Adat", desc: "Mahakarya arsitektur tradisional suku Banjar dengan atap menjulang tinggi (Bubungan Tinggi) dan ukiran relief kaligrafi flora khas Kalimantan Selatan." },
         { id: "taman-siring-martapura", title: "Taman Siring 0 Km", tag: "Taman Kota - Jl. Sudirman", location: "Tepian Sungai Martapura", badge: "Ruang Publik", desc: "Kawasan pedestrian ramah pejalan kaki di sepanjang pesisir sungai yang dilengkapi arena skateboard, pasar kaget akhir pekan, dan dermaga susur sungai." },
-        { id: "tugu-nol-kilometer", title: "Tugu Nol Kilometer", tag: "Landmark - Pal 0", location: "Siring Nol Kilometer", badge: "Titik Nol Kota", desc: "Monumen bersejarah penanda titik pusat acuan jarak geometris Kota Banjarmasin, menghadap langsung ke deretan kantor gubernuran lawas dan sungai." }
+        { id: "tugu-nol-kilometer", title: "Tugu Nol Kilometer", tag: "Landmark - Pal 0", location: "Siring Nol Kilometer", badge: "Titik Nol Kota", desc: "Monumen bersejarah penanda titik pusat acuan jarak geometris Kota Banjarmasin, menghadap langsung ke deretan kantor gubernuran lawas dan sungai." },
+        { id: "kubah-basirih", title: "Kubah Basirih & Rumah Lanting", tag: "Religi & Sungai - Basirih", location: "Basirih, Banjarmasin Barat", badge: "Wisata Religi", desc: "Makam ulama kharismatik Habib Hamid bin Abbas Bahasyim di tepian Sungai Martapura yang dapat diakses via darat maupun perahu kelotok, berdampingan dengan deretan rumah rakit tradisional (Rumah Lanting)." },
+        { id: "festival-pasar-terapung", title: "Festival Pasar Terapung & Kampung Hijau", tag: "Event Bahari - Sungai Martapura", location: "Siring & Sungai Bilu", badge: "Festival & Kampung", desc: "Atraksi tahunan ratusan jukung hias dan lampion tanglong di Sungai Martapura, berpadu dengan kampung wisata tepi sungai Kampung Hijau dan Kampung Biru." }
       ],
       itineraryRoadmap: [
         { time: "05:30 WITA", title: "Subuh Fajar di Lok Baintan", desc: "Menyaksikan serbuan ratusan perahu jukung tradisional yang bertransaksi hasil bumi saat matahari terbit.", duration: "3 Jam", highlight: "Pasar Terapung" },
@@ -168,7 +172,8 @@ export const pagesTranslations = {
         { id: "nasi-kuning", title: "Nasi Kuning Bumbu Habang", desc: "Sarapan wajib warga Banua! Nasi kuning pulen bertabur serundeng berpadu sempurna dengan Bumbu Habang (Bumbu Merah) yang dimasak dari cabai kering besar tanpa biji menghasilkan rasa manis, gurih, dan warna merah pekat yang menggoda.", aroma: "Kunyit & Karamel Pedas", location: "Nasi Kuning Cempaka" },
         { id: "lontong-orari", title: "Lontong Orari Jumbo", desc: "Lontong unik berbentuk segitiga berpasangan. Disajikan dengan nangka muda kuah santan cair, ikan gabus bumbu habang, dan taburan bawang goreng melimpah.", aroma: "Gurih Santan", location: "Lontong Orari Sungai Baru" },
         { id: "gangan-asam", title: "Gangan Asam Patin", desc: "Sayur kuah kuning segar berpadu asam terong, timun, dan kubis dengan potongan kepala atau daging Ikan Patin / Haruan khas perairan Kalimantan. Asam, gurih, segar alami.", aroma: "Asam Segar & Kunyit", location: "RM Gangan Asam Cempaka" },
-        { id: "nasi-itik-gambut", title: "Nasi Itik Gambut", desc: "Kuliner ikonik kawasan Gambut bertekstur daging itik super empuk yang dimasak berjam-jam dalam bumbu habang kental beraroma kayu manis dan gula aren gurih.", aroma: "Bumbu Habang & Daun Pisang", location: "Nasi Itik Gambut Tenda Biru" }
+        { id: "nasi-itik-gambut", title: "Nasi Itik Gambut", desc: "Kuliner ikonik kawasan Gambut bertekstur daging itik super empuk yang dimasak berjam-jam dalam bumbu habang kental beraroma kayu manis dan gula aren gurih.", aroma: "Bumbu Habang & Daun Pisang", location: "Nasi Itik Gambut Tenda Biru" },
+        { id: "pais-patin", title: "Pais Patin & Ikan Baung", desc: "Olahan ikan sungai khas Banjar yang dibumbui kelapa parut sangrai, kunyit, kemiri, dan belimbing wuluh lalu dibungkus daun pisang dan dibakar di atas bara hingga harum.", aroma: "Kelapa Sangrai & Asam Segar", location: "Sentra Kuliner Banua Anyar" }
       ],
       wadaiCollection: [
         { name: "Bingka Kentang Banjar", tag: "Manis Legit & Lembut" },
@@ -717,7 +722,9 @@ export const pagesTranslations = {
       ],
       festivalResmiData: [
         { title: 'Banjarmasin Sasirangan Festival (BSF)', desc: 'The biggest annual event (8th edition in 2024) held at Siring Menara Pandang & Duta Mall. Showcases fashion shows, craft exhibitions, and designer competitions, generating billions in local creative economy.', portalName: 'Banjarmasin Government Portal', tag: 'Fabric Festival' },
-        { title: 'Decorated Jukung Tanglong Festival', desc: 'An official annual festival featuring decorated boats lit with lanterns (tanglong) cruising the Martapura River at night, run by Disbudporapar Banjarmasin.', portalName: 'Disbudporapar Banjarmasin', tag: 'Maritime Festival' }
+        { title: 'Decorated Jukung Tanglong Festival', desc: 'An official annual festival featuring decorated boats lit with lanterns (tanglong) cruising the Martapura River at night, run by Disbudporapar Banjarmasin.', portalName: 'Disbudporapar Banjarmasin', tag: 'Maritime Festival' },
+        { title: 'Banjar Baayun Maulid Tradition', desc: 'A distinctive Banjar cultural ritual held in Rabiul Awal at Sultan Suriansyah Mosque, gently swinging children and elders in hammocks adorned with ketupat, coconut leaves, and Sasirangan cloth.', portalName: 'Sultan Suriansyah Mosque & Disbudporapar', tag: 'Sacred Tradition' },
+        { title: 'Banjarmasin Pasar Wadai Ramadan', desc: 'An annual Ramadan culinary market along the Martapura River offering dozens of authentic Banjar cakes including Ipau, Amparan Tatak, Bingka Kentang, and Bingka Barandam.', portalName: 'Banjarmasin Government Portal', tag: 'Seasonal Culinary' }
       ],
       sanggarResmiData: [
         { name: 'Kampung Sasirangan Craft Center', category: 'Textile Craft Hub', location: 'Kampung Jelujur & Seberang Mesjid', desc: 'Hub for education and natural dye preservation. Kampung Jelujur is officially designated as the core supply chain of Sasirangan crafts.', linkText: '📸/🎥 Explore Works on Instagram' },
@@ -786,7 +793,9 @@ export const pagesTranslations = {
         { id: "masjid-suriansyah", title: "Sultan Suriansyah Mosque", tag: "Religious - North Kuin", location: "Kuin Utara, North Banjarmasin", badge: "Religious Tourism", desc: "The oldest historic mosque in South Kalimantan in traditional Banjar architectural style with everlasting wood calligraphic carvings." },
         { id: "rumah-adat-bubungan-tinggi", title: "Bubungan Tinggi Traditional House", tag: "Architecture - Banua Anyar", location: "Banjar Traditional House Complex", badge: "Architectural Heritage", desc: "A masterpiece of traditional Banjar architecture with a soaring roof (Bubungan Tinggi) and South Kalimantan flora reliefs." },
         { id: "taman-siring-martapura", title: "Siring 0 Km Park", tag: "City Park - Jl. Sudirman", location: "Martapura Riverbank", badge: "Public Space", desc: "A pedestrian-friendly area along the siring riverbank featuring skateboard ramps, weekend markets, and kelotok docks." },
-        { id: "tugu-nol-kilometer", title: "Zero Kilometer Monument", tag: "Landmark - Pal 0", location: "Zero Kilometer Siring", badge: "Zero City Point", desc: "A historic monument marking the geometric zero point of Banjarmasin, directly facing the old governor office and the river." }
+        { id: "tugu-nol-kilometer", title: "Zero Kilometer Monument", tag: "Landmark - Pal 0", location: "Zero Kilometer Siring", badge: "Zero City Point", desc: "A historic monument marking the geometric zero point of Banjarmasin, directly facing the old governor office and the river." },
+        { id: "kubah-basirih", title: "Kubah Basirih & Rumah Lanting", tag: "Religious & River - Basirih", location: "Basirih, West Banjarmasin", badge: "Religious Heritage", desc: "The revered riverside tomb of scholar Habib Hamid bin Abbas Bahasyim, accessible by road or klotok boat alongside historic Rumah Lanting floating wooden houses." },
+        { id: "festival-pasar-terapung", title: "Floating Market Festival & Green Village", tag: "Maritime Event - Martapura River", location: "Siring & Sungai Bilu", badge: "Festival & Village", desc: "Annual parade of hundreds of decorated jukung boats and tanglong lanterns on the Martapura River, paired with colorful riverfront villages Kampung Hijau and Kampung Biru." }
       ],
       itineraryRoadmap: [
         { time: "05:30 WITA", title: "Dawn at Lok Baintan", desc: "Witness hundreds of traditional jukung boats trading fresh produce as the sun rises.", duration: "3 Hours", highlight: "Floating Market" },
@@ -831,7 +840,8 @@ export const pagesTranslations = {
         { id: "nasi-kuning", title: "Nasi Kuning Bumbu Habang", desc: "A mandatory breakfast for locals! Fragrant yellow rice topped with toasted coconut and served with Bumbu Habang (Red Paste) made of large dry chilies.", aroma: "Turmeric & Spicy Caramel", location: "Nasi Kuning Cempaka" },
         { id: "lontong-orari", title: "Jumbo Lontong Orari", desc: "Unique triangular-shaped lontong. Served with young jackfruit in light coconut milk, snakehead fish or duck egg in habang seasoning.", aroma: "Savory Coconut", location: "Lontong Orari Sungai Baru" },
         { id: "gangan-asam", title: "Gangan Asam Patin", desc: "Fresh yellow vegetable soup mixed with sour eggplant, cucumber, and cabbage alongside patin fish. Sour, savory, and naturally fresh.", aroma: "Fresh Sour & Turmeric", location: "RM Gangan Asam Cempaka" },
-        { id: "nasi-itik-gambut", title: "Nasi Itik Gambut", desc: "An iconic culinary treat from Gambut featuring super tender duck meat cooked for hours in thick habang sauce infused with cinnamon and palm sugar.", aroma: "Habang Spices & Banana Leaf", location: "Nasi Itik Gambut Tenda Biru" }
+        { id: "nasi-itik-gambut", title: "Nasi Itik Gambut", desc: "An iconic culinary treat from Gambut featuring super tender duck meat cooked for hours in thick habang sauce infused with cinnamon and palm sugar.", aroma: "Habang Spices & Banana Leaf", location: "Nasi Itik Gambut Tenda Biru" },
+        { id: "pais-patin", title: "Pais Patin & Baung River Fish", desc: "Authentic Banjar river fish coated in toasted grated coconut, turmeric, candlenut, and sour bilimbi, wrapped in banana leaves and charcoal-grilled.", aroma: "Toasted Coconut & Tangy Herbs", location: "Banua Anyar Culinary Center" }
       ],
       wadaiCollection: [
         { name: "Banjar Potato Bingka", tag: "Legit Sweet & Soft" },
@@ -1390,7 +1400,9 @@ export const pagesTranslations = {
       ],
       festivalResmiData: [
         { title: 'Banjarmasin Sasirangan Festival (BSF)', desc: 'Ajang tahunan terbesar (BSF) mempamerkan pertunjukan fesyen, pameran kraf UMKM, dan perarakan basasirangan yang menjana ekonomi kreatif tempatan.', portalName: 'Portal Rasmi Kota Banjarmasin', tag: 'Festival Wastra' },
-        { title: 'Festival Jukung Hias Tanglong', desc: 'Acara tahunan rasmi mempamerkan ratusan bot tradisional jukung berhiaskan lampu tanglong berarak di Sungai Martapura malam hari.', portalName: 'Disbudporapar Banjarmasin', tag: 'Festival Bahari' }
+        { title: 'Festival Jukung Hias Tanglong', desc: 'Acara tahunan rasmi mempamerkan ratusan bot tradisional jukung berhiaskan lampu tanglong berarak di Sungai Martapura malam hari.', portalName: 'Disbudporapar Banjarmasin', tag: 'Festival Bahari' },
+        { title: 'Tradisi Baayun Maulid Banjar', desc: 'Upacara budaya unik setiap Rabiul Awal di Masjid Sultan Suriansyah dengan mengayun kanak-kanak dalam buaian berhias ketupat dan kain Sasirangan sambil berselawat.', portalName: 'Masjid Sultan Suriansyah & Disbudporapar', tag: 'Tradisi Suci' },
+        { title: 'Pasar Wadai Ramadan Banjarmasin', desc: 'Bazar kulinari tahunan sepanjang bulan Ramadan di tepi Sungai Martapura yang menghimpunkan puluhan kuih tradisional Banjar seperti Ipau, Amparan Tatak, dan Bingka Barandam.', portalName: 'Portal Rasmi Kota Banjarmasin', tag: 'Kulinari Bermusim' }
       ],
       sanggarResmiData: [
         { name: 'Komuniti Pengrajin Kampung Sasirangan', category: 'Pusat Kraftangan Kain', location: 'Kampung Jelujur & Seberang Mesjid', desc: 'Pusat edukasi dan pemeliharaan kain Sasirangan pewarnaan semula jadi.', linkText: '📸/🎥 Teroka Karya di Instagram' },
@@ -1457,7 +1469,9 @@ export const pagesTranslations = {
         { id: "masjid-suriansyah", title: "Masjid Sultan Suriansyah", tag: "Religi - Kuin Utara", location: "Kuin Utara, Banjarmasin Utara", badge: "Wisata Religi", desc: "Masjid bersejarah tertua di Kalimantan Selatan dengan arsitektur tradisional Banjar dan ukiran kayu kaligrafi." },
         { id: "rumah-adat-bubungan-tinggi", title: "Rumah Adat Bubungan Tinggi", tag: "Arsitektur - Banua Anyar", location: "Kompleks Rumah Adat Banjar", badge: "Warisan Seni Bina", desc: "Seni bina tradisional suku Banjar dengan atap tinggi (Bubungan Tinggi) dan ukiran relief flora." },
         { id: "taman-siring-martapura", title: "Taman Siring 0 Km", tag: "Taman Kota - Jl. Sudirman", location: "Pesisir Sungai Martapura", badge: "Ruang Awam", desc: "Kawasan pedestrian mesra pejalan kaki di sepanjang pesisir sungai dilengkapi arena skateboard dan dermaga." },
-        { id: "tugu-nol-kilometer", title: "Tugu Nol Kilometer", tag: "Landmark - Pal 0", location: "Siring Nol Kilometer", badge: "Titik Nol Kota", desc: "Monumen bersejarah penanda titik pusat acuan jarak geometrik Kota Banjarmasin." }
+        { id: "tugu-nol-kilometer", title: "Tugu Nol Kilometer", tag: "Landmark - Pal 0", location: "Siring Nol Kilometer", badge: "Titik Nol Kota", desc: "Monumen bersejarah penanda titik pusat acuan jarak geometrik Kota Banjarmasin." },
+        { id: "kubah-basirih", title: "Kubah Basirih & Rumah Lanting", tag: "Religi & Sungai - Basirih", location: "Basirih, Banjarmasin Barat", badge: "Pelancongan Religi", desc: "Makam ulama Habib Hamid bin Abbas Bahasyim di tebing Sungai Martapura yang boleh diakses melalui darat mahupun bot klotok, bersebelahan rumah rakit tradisional (Rumah Lanting)." },
+        { id: "festival-pasar-terapung", title: "Festival Pasar Terapung & Kampung Hijau", tag: "Acara Bahari - Sungai Martapura", location: "Siring & Sungai Bilu", badge: "Festival & Kampung", desc: "Perarakan tahunan ratusan jukung hias dan tanglong di Sungai Martapura, digabungkan dengan kampung pelancongan Kampung Hijau dan Kampung Biru." }
       ],
       itineraryRoadmap: [
         { time: "05:30 WITA", title: "Subuh Fajar di Lok Baintan", desc: "Menyaksikan ratusan perahu jukung tradisional yang bertransaksi hasil bumi saat matahari terbit.", duration: "3 Jam", highlight: "Pasar Terapung" },
@@ -1502,7 +1516,8 @@ export const pagesTranslations = {
         { id: "nasi-kuning", title: "Nasi Kuning Bumbu Habang", desc: "Sarapan wajib warga! Nasi kuning bertabur serunding kelapa berpadu bumbu habang (cili merah kering).", aroma: "Kunyit & Karamel Pedas", location: "Nasi Kuning Cempaka" },
         { id: "lontong-orari", title: "Lontong Orari Jumbo", desc: "Lontong berbentuk segi tiga berpasangan disajikan bersama nangka muda kuah santan, ikan gabus bumbu habang, dan bawang goreng.", aroma: "Lemak Santan", location: "Lontong Orari Sungai Baru" },
         { id: "gangan-asam", title: "Gangan Asam Patin", desc: "Sup sayur kuning segar asam terung, timun, dan kubis dengan kepala atau isi Ikan Patin. Asam, manis, masin secukup rasa.", aroma: "Asam Segar & Kunyit", location: "RM Gangan Asam Cempaka" },
-        { id: "nasi-itik-gambut", title: "Nasi Itik Gambut", desc: "Daging itik empuk dimasak lama dalam bumbu habang pekat beraroma kayu manis dan gula melaka.", aroma: "Bumbu Habang & Daun Pisang", location: "Nasi Itik Gambut Tenda Biru" }
+        { id: "nasi-itik-gambut", title: "Nasi Itik Gambut", desc: "Daging itik empuk dimasak lama dalam bumbu habang pekat beraroma kayu manis dan gula melaka.", aroma: "Bumbu Habang & Daun Pisang", location: "Nasi Itik Gambut Tenda Biru" },
+        { id: "pais-patin", title: "Pais Patin & Ikan Baung", desc: "Hidangan ikan sungai Banjar bersama kelapa parut sangai, kunyit, dan belimbing buluh yang dibungkus daun pisang lalu dibakar harum.", aroma: "Kelapa Sangai & Asam Segar", location: "Sentra Kulinari Banua Anyar" }
       ],
       wadaiCollection: [
         { name: "Bingka Kentang Banjar", tag: "Manis Lembut & Legit" },
@@ -2060,7 +2075,9 @@ export const pagesTranslations = {
       ],
       festivalResmiData: [
         { title: '马辰萨希朗安文化节 (BSF)', desc: '年度最大盛事（2024年第八届）在观景台和杜塔商城举行。举办时装秀、手工艺展、设计大赛等，创造了数亿印尼盾的创意经济产值。', portalName: '马辰市政府官方网站', tag: '非遗扎染节' },
-        { title: '彩灯水上木船节 (Tanglong)', desc: '一年一度的水上木船巡游节，展示数百只挂满彩灯的木船在夜间巡航马尔塔普拉河，由旅游局主办。', portalName: '马辰文化旅游体育局', tag: '水上嘉年华' }
+        { title: '彩灯水上木船节 (Tanglong)', desc: '一年一度的水上木船巡游节，展示数百只挂满彩灯的木船在夜间巡航马尔塔普拉河，由旅游局主办。', portalName: '马辰文化旅游体育局', tag: '水上嘉年华' },
+        { title: '班贾尔 Baayun Maulid 传统仪式', desc: '每年伊斯兰历三月在苏丹苏里安夏清真寺举行的独特文化仪式，用粽子、椰叶和 Sasirangan 织物装饰摇篮并吟诵祝福歌谣。', portalName: '苏丹苏里安夏清真寺与旅游局', tag: '神圣传统' },
+        { title: '班贾尔马辛斋月传统糕点市集', desc: '斋月期间在马塔普拉河畔举办的年度美食市集，汇集数十种地道班贾尔糕点，包括 Ipau、Amparan Tatak 与 Bingka Barandam。', portalName: '马辰市政府官方网站', tag: '季节美食' }
       ],
       sanggarResmiData: [
         { name: '萨希朗安手工艺村', category: '扎染纺织工业园', location: 'Kampung Jelujur & Seberang Mesjid', desc: '传承天然染色与手工编织的教育与产业中心。Kampung Jelujur 是经官方认定的萨希朗安非遗产业链基地。', linkText: '📸/🎥 在 Instagram 上探索作品' },
@@ -2126,7 +2143,9 @@ export const pagesTranslations = {
         { id: "masjid-suriansyah", title: "苏丹苏里安萨清真寺", tag: "古迹宗教 - 北库因", location: "北马辰 Kuin Utara", badge: "历史宗教旅游", desc: "南加里曼丹现存最古老的历史清真寺，采用班加尔传统高脚木构建筑风格，内部雕刻着精美的阿拉伯书法。" },
         { id: "rumah-adat-bubungan-tinggi", title: "高屋脊传统王室古屋", tag: "建筑艺术 - Banua Anyar", location: "班加尔传统古屋保护区", badge: "建筑遗产", desc: "班加尔传统建筑的杰作，拥有高耸的45度屋脊（Bubungan Tinggi）以及精致的南加里曼丹花卉浮雕。" },
         { id: "taman-siring-martapura", title: "Siring 0 公里河滨公园", tag: "城市公园 - 苏迪曼路", location: "马尔塔普拉河岸", badge: "公共空间", desc: "沿河而建的无障碍步行亲水步道，设有滑板场地、周末休闲集市以及观光游船游艇码头。" },
-        { id: "tugu-nol-kilometer", title: "零公里纪念碑", tag: "地理标志 - Pal 0", location: "Siring 零公里处", badge: "城市中心起点", desc: "标示马辰市地理中心零点位置的历史纪念碑，正对旧省政府大楼和开阔的河流。" }
+        { id: "tugu-nol-kilometer", title: "零公里纪念碑", tag: "地理标志 - Pal 0", location: "Siring 零公里处", badge: "城市中心起点", desc: "标示马辰市地理中心零点位置的历史纪念碑，正对旧省政府大楼和开阔的河流。" },
+        { id: "kubah-basirih", title: "Kubah Basirih 与水上浮屋", tag: "宗教与河畔 - Basirih", location: "班贾尔马辛西区 Basirih", badge: "宗教圣地", desc: "位于马塔普拉河畔的历史宗教圣地，可乘 klotok 木船直达码头，周边保留着独特的传统水上木屋 Rumah Lanting。" },
+        { id: "festival-pasar-terapung", title: "水上市场节与绿色水乡", tag: "水上节庆 - 马塔普拉河", location: "Siring 与 Sungai Bilu", badge: "节庆与水乡", desc: "每年在马塔普拉河上演的数百艘装饰木船与灯笼船巡游，串联绿色村（Kampung Hijau）与蓝色村（Kampung Biru）。" }
       ],
       itineraryRoadmap: [
         { time: "05:30 WITA", title: "洛拜坦黎明晨曦", desc: "在朝阳初升时，亲眼见证数百艘传统 jukung 细长木船在河面上穿梭交易新鲜农产品。", duration: "3 小时", highlight: "水上市场" },
@@ -2171,7 +2190,8 @@ export const pagesTranslations = {
         { id: "nasi-kuning", title: "哈邦红酱椰浆黄姜饭", desc: "马辰市民雷打不动的标志性早餐！用椰浆和姜黄煮制的黄金米饭撒上椰丝，搭配用哈邦红酱煮制的野生黑鱼（Ikan Haruan）和大量香脆的红葱头酥。", aroma: "姜黄与甜辣焦糖香", location: "Cempaka 黄姜饭店" },
         { id: "lontong-orari", title: "巨无霸三角三角米糕", desc: "呈扁平大三角形的特色双生米糕。浸入加了嫩波罗蜜炖煮的稀椰浆中，搭配用哈邦红酱煮制的野生黑鱼（Ikan Haruan）和大量香脆的红葱头酥。", aroma: "阻力椰香与红葱酥", location: "Lontong Orari Sungai Baru" },
         { id: "gangan-asam", title: "酸辣黄姜 Patin 鱼汤", desc: "用新鲜的 Patin 鲶鱼或 Haruan 黑鱼段，加入酸茄、黄瓜、卷心菜和黄姜熬制的澄黄鲜鱼汤。口感酸辣开胃，带有鲜鱼汤自然的清甜。", aroma: "酸辣开胃与鲜鱼姜黄", location: "RM Gangan Asam Cempaka" },
-        { id: "nasi-itik-gambut", title: "红酱慢炖土鸭饭", desc: "甘布特（Gambut）地区的招牌美食。将本地土鸭肉在浓稠的哈邦红酱中慢火炖煮数小时，使肉质极其酥烂脱骨，融入了椰糖和肉桂的香气，用香蕉叶包裹。", aroma: "干椒红酱与蕉叶清香", location: "Nasi Itik Gambut Tenda Biru" }
+        { id: "nasi-itik-gambut", title: "红酱慢炖土鸭饭", desc: "甘布特（Gambut）地区的招牌美食。将本地土鸭肉在浓稠的哈邦红酱中慢火炖煮数小时，使肉质极其酥烂脱骨，融入了椰糖和肉桂的香气，用香蕉叶包裹。", aroma: "干椒红酱与蕉叶清香", location: "Nasi Itik Gambut Tenda Biru" },
+        { id: "pais-patin", title: "香蕉叶烤鱼 Pais Patin", desc: "班贾尔地道河鱼料理，用炒香椰丝、姜黄、石栗和酸杨桃酱腌制河鱼后包裹在香蕉叶中炭烤，鲜嫩多汁且酸香开胃。", aroma: "烤椰丝与鲜香草本", location: "Banua Anyar 河畔美食中心" }
       ],
       wadaiCollection: [
         { name: "马辰土豆冰卡糕 (Bingka)", tag: "极其软糯清甜" },

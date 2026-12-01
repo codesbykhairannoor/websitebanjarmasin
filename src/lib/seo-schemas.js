@@ -212,6 +212,8 @@ export function getWisataSchemas(lang = "id") {
     { name: "Patung Bekantan", desc: "Ikon maskot fauna endemik Kalimantan Selatan di kawasan Siring Pierre Tendean.", img: "/wisata/960px-Taman_Siring_Banjarmasin.webp" },
     { name: "Masjid Sultan Suriansyah", desc: "Masjid tertua di Kalimantan Selatan peninggalan Kesultanan Banjar abad ke-16.", img: "/wisata/masjid-sultan-suriansyah.webp" },
     { name: "Pulau Kembang", desc: "Kawasan konservasi delta Sungai Barito habitat kera ekor panjang dan bekantan.", img: "/wisata/pulau-kembang.webp" },
+    { name: "Kubah Basirih & Rumah Lanting", desc: "Wisata religi tepi Sungai Martapura dan arsitektur rumah rakit tradisional Banjar.", img: "/blog/kubah-basirih-banjarmasin.webp" },
+    { name: "Festival Pasar Terapung & Kampung Hijau", desc: "Parade jukung hias, lampion tanglong, dan kampung wisata tepi sungai Banjarmasin.", img: "/blog/festival-pasar-terapung-banjarmasin.webp" },
   ];
 
   return [
@@ -255,6 +257,7 @@ export function getKulinerSchemas(lang = "id") {
     { name: "Ketupat Kandangan", desc: "Ketupat lembut dengan kuah santan kental dan ikan haruan (gabus) panggang asap." },
     { name: "Lontong Orari", desc: "Lontong segitiga khas Banjarmasin dengan sayur nangka dan lauk masak habang." },
     { name: "Bingka Kentang", desc: "Kue tradisional Banjar bertekstur lembut dengan aroma pandan dan santan." },
+    { name: "Pais Patin & Ikan Baung", desc: "Ikan sungai khas Banjar dengan kelapa parut sangrai, kunyit, dan belimbing wuluh bakar daun pisang." },
   ];
 
   return [

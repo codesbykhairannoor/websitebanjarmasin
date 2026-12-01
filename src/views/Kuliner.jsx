@@ -30,7 +30,8 @@ export default function Kuliner() {
     { id: "nasi-kuning", icon: "🍛", img: "/kuliner/nasi kuning bumbu hambang.webp", maps: "https://maps.google.com/?q=Nasi+Kuning+Cempaka+Banjarmasin" },
     { id: "lontong-orari", icon: "🥣", img: "/kuliner/lontong orari.webp", maps: "https://maps.google.com/?q=Lontong+Orari+Banjarmasin" },
     { id: "gangan-asam", icon: "🐟", img: "/kuliner/gangan asam.webp", maps: "https://maps.google.com/?q=Gangan+Asam+Banjarmasin" },
-    { id: "nasi-itik-gambut", icon: "🦆", img: "/kuliner/nasi itik gambut.webp", maps: "https://maps.google.com/?q=Nasi+Itik+Gambut" }
+    { id: "nasi-itik-gambut", icon: "🦆", img: "/kuliner/nasi itik gambut.webp", maps: "https://maps.google.com/?q=Nasi+Itik+Gambut" },
+    { id: "pais-patin", icon: "🌿", img: "/blog/kuliner-sungai-banjarmasin.webp", maps: "https://maps.google.com/?q=Kuliner+Banua+Anyar+Banjarmasin" }
   ];
 
   const translatedMainDishes = tLocal('mainDishes') || [];

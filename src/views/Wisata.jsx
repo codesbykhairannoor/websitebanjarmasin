@@ -27,6 +27,8 @@ export default function Wisata() {
     { id: "tugu-nol-kilometer", image: "/wisata/menara tugu pal 0.webp", heightClass: "h-[300px] lg:h-[360px] w-[130px] lg:w-[160px]" },
     { id: "taman-jahri-saleh", image: "/wisata/taman satwa.webp", heightClass: "h-[380px] lg:h-[460px] w-[150px] lg:w-[185px]" },
     { id: "pulau-kembang", image: "/wisata/pulau kambang.webp", heightClass: "h-[300px] lg:h-[360px] w-[130px] lg:w-[160px]" },
+    { id: "kubah-basirih", image: "/blog/kubah-basirih-banjarmasin.webp", heightClass: "h-[380px] lg:h-[460px] w-[150px] lg:w-[185px]" },
+    { id: "festival-pasar-terapung", image: "/blog/festival-pasar-terapung-banjarmasin.webp", heightClass: "h-[300px] lg:h-[360px] w-[130px] lg:w-[160px]" },
     { id: "duta-mall", image: "/wisata/dutamall.webp", heightClass: "h-[460px] lg:h-[540px] w-[170px] lg:w-[210px] shadow-[0_0_40px_rgba(244,192,56,0.25)]" }
   ];
 
