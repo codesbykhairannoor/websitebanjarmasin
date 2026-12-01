@@ -172,128 +172,128 @@ export default function Wisata() {
           ========================================================================= */}
       <section className="w-full relative flex justify-center items-end overflow-hidden pb-16 pt-4 px-2 sm:px-0">
 
-          {/* === MOBILE & TABLET (< sm): Interlocking Asymmetric Bento Grid (Zero Empty Space) === */}
-          <div className="flex sm:hidden flex-col gap-3 w-full px-3 pb-6 z-20">
-            <div className="grid grid-cols-2 gap-3 w-full">
-              {heroDestinations.slice(0, 5).map((dest, idx) => {
-                let gridClasses = "col-span-1 h-[168px]";
-                if (idx === 0) gridClasses = "col-span-2 h-[190px]";
-                else if (idx === 1) gridClasses = "col-span-1 row-span-2 h-[348px]";
-                else if (idx === 4) gridClasses = "col-span-2 h-[190px]";
+        {/* === MOBILE & TABLET (< sm): Interlocking Asymmetric Bento Grid (Zero Empty Space) === */}
+        <div className="flex sm:hidden flex-col gap-3 w-full px-3 pb-6 z-20">
+          <div className="grid grid-cols-2 gap-3 w-full">
+            {heroDestinations.slice(0, 5).map((dest, idx) => {
+              let gridClasses = "col-span-1 h-[168px]";
+              if (idx === 0) gridClasses = "col-span-2 h-[190px]";
+              else if (idx === 1) gridClasses = "col-span-1 row-span-2 h-[348px]";
+              else if (idx === 4) gridClasses = "col-span-2 h-[190px]";
 
-                return (
-                  <div
-                    key={dest.id || idx}
-                    onClick={() => {
-                      setCarouselItems([dest, ...heroDestinations.filter(d => d.id !== dest.id)]);
-                      const el = document.getElementById("showcase-section");
-                      if (el) el.scrollIntoView({ behavior: "smooth" });
-                    }}
-                    className={`relative rounded-2xl overflow-hidden shadow-lg border border-[var(--glass-border)] group cursor-pointer transition-all duration-300 active:scale-[0.98] ${gridClasses}`}
-                  >
-                    <img
-                      src={encodeURI(dest.image)}
-                      alt={dest.title}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/95 via-[#050B14]/25 to-transparent flex flex-col justify-end p-3.5" />
-                    
-                    {dest.badge && (
-                      <div className="absolute top-2.5 right-2.5 z-10">
-                        <span className="px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md text-[#F4C038] font-bold text-[8px] tracking-wider uppercase border border-[#F4C038]/30">
-                          {dest.badge}
-                        </span>
-                      </div>
-                    )}
+              return (
+                <div
+                  key={dest.id || idx}
+                  onClick={() => {
+                    setCarouselItems([dest, ...heroDestinations.filter(d => d.id !== dest.id)]);
+                    const el = document.getElementById("showcase-section");
+                    if (el) el.scrollIntoView({ behavior: "smooth" });
+                  }}
+                  className={`relative rounded-2xl overflow-hidden shadow-lg border border-[var(--glass-border)] group cursor-pointer transition-all duration-300 active:scale-[0.98] ${gridClasses}`}
+                >
+                  <img
+                    src={encodeURI(dest.image)}
+                    alt={dest.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/95 via-[#050B14]/25 to-transparent flex flex-col justify-end p-3.5" />
 
-                    <div className="absolute bottom-3 left-3 right-3 z-10 text-left">
-                      <span className="text-[#33C3B3] font-bold text-[9px] uppercase tracking-widest block mb-0.5 line-clamp-1">
-                        {dest.tag || dest.location}
+                  {dest.badge && (
+                    <div className="absolute top-2.5 right-2.5 z-10">
+                      <span className="px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-md text-[#F4C038] font-bold text-[8px] tracking-wider uppercase border border-[#F4C038]/30">
+                        {dest.badge}
                       </span>
-                      <h3 className="text-sm font-black font-heading text-white leading-tight drop-shadow line-clamp-1">
-                        {dest.title}
-                      </h3>
                     </div>
+                  )}
+
+                  <div className="absolute bottom-3 left-3 right-3 z-10 text-left">
+                    <span className="text-[#33C3B3] font-bold text-[9px] uppercase tracking-widest block mb-0.5 line-clamp-1">
+                      {dest.tag || dest.location}
+                    </span>
+                    <h3 className="text-sm font-black font-heading text-white leading-tight drop-shadow line-clamp-1">
+                      {dest.title}
+                    </h3>
                   </div>
-                );
-              })}
-            </div>
+                </div>
+              );
+            })}
           </div>
+        </div>
 
-          {/* === DESKTOP sm+: Original fan layout === */}
-          {/* Outer Left */}
-          <div className="w-[16vw] h-[250px] sm:h-[350px] md:h-[450px] z-10 rounded-2xl md:rounded-3xl overflow-hidden relative shrink-0 shadow-lg hidden sm:block">
-            <img loading="lazy" src={heroDestinations[0].image} alt={heroDestinations[0].title} className="w-full h-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-4">
-              <span className="hidden lg:inline-block text-[#F4C038] text-[9px] md:text-[10px] font-bold tracking-widest uppercase mb-1 drop-shadow-md">
-                {heroDestinations[0].tag}
-              </span>
-              <h3 className="text-xs sm:text-sm md:text-base font-black text-white font-heading leading-tight drop-shadow-lg">
-                {heroDestinations[0].title}
-              </h3>
-            </div>
+        {/* === DESKTOP sm+: Original fan layout === */}
+        {/* Outer Left */}
+        <div className="w-[16vw] h-[250px] sm:h-[350px] md:h-[450px] z-10 rounded-2xl md:rounded-3xl overflow-hidden relative shrink-0 shadow-lg hidden sm:block">
+          <img loading="lazy" src={heroDestinations[0].image} alt={heroDestinations[0].title} className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-4">
+            <span className="hidden lg:inline-block text-[#F4C038] text-[9px] md:text-[10px] font-bold tracking-widest uppercase mb-1 drop-shadow-md">
+              {heroDestinations[0].tag}
+            </span>
+            <h3 className="text-xs sm:text-sm md:text-base font-black text-white font-heading leading-tight drop-shadow-lg">
+              {heroDestinations[0].title}
+            </h3>
           </div>
+        </div>
 
-          {/* Middle Left */}
-          <div className="w-[21vw] h-[350px] sm:h-[450px] md:h-[550px] z-20 rounded-2xl md:rounded-3xl overflow-hidden relative shrink-0 shadow-xl hidden sm:block">
-            <img loading="lazy" src={heroDestinations[1].image} alt={heroDestinations[1].title} className="w-full h-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-5">
-              <span className="hidden lg:inline-block text-[#F4C038] text-[10px] md:text-xs font-bold tracking-widest uppercase mb-1 drop-shadow-md">
-                {heroDestinations[1].tag}
-              </span>
-              <h3 className="text-sm sm:text-base md:text-xl font-black text-white font-heading leading-tight drop-shadow-lg">
-                {heroDestinations[1].title}
-              </h3>
-            </div>
+        {/* Middle Left */}
+        <div className="w-[21vw] h-[350px] sm:h-[450px] md:h-[550px] z-20 rounded-2xl md:rounded-3xl overflow-hidden relative shrink-0 shadow-xl hidden sm:block">
+          <img loading="lazy" src={heroDestinations[1].image} alt={heroDestinations[1].title} className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-5">
+            <span className="hidden lg:inline-block text-[#F4C038] text-[10px] md:text-xs font-bold tracking-widest uppercase mb-1 drop-shadow-md">
+              {heroDestinations[1].tag}
+            </span>
+            <h3 className="text-sm sm:text-base md:text-xl font-black text-white font-heading leading-tight drop-shadow-lg">
+              {heroDestinations[1].title}
+            </h3>
           </div>
+        </div>
 
-          {/* Center (Main) */}
-          <div className="w-[26vw] h-[550px] md:h-[650px] z-30 rounded-2xl md:rounded-3xl overflow-hidden relative shadow-[0_20px_50px_rgba(0,0,0,0.6)] shrink-0 hidden sm:block">
-            <img loading="lazy" src={heroDestinations[2].image} alt={heroDestinations[2].title} className="w-full h-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-6 sm:p-10">
-              <span className="hidden lg:inline-block text-[#F4C038] text-xs md:text-sm font-bold tracking-widest uppercase mb-1 drop-shadow-md">
-                {heroDestinations[2].tag}
-              </span>
-              <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-white font-heading leading-tight drop-shadow-lg">
-                {heroDestinations[2].title}
-              </h3>
-            </div>
+        {/* Center (Main) */}
+        <div className="w-[26vw] h-[550px] md:h-[650px] z-30 rounded-2xl md:rounded-3xl overflow-hidden relative shadow-[0_20px_50px_rgba(0,0,0,0.6)] shrink-0 hidden sm:block">
+          <img loading="lazy" src={heroDestinations[2].image} alt={heroDestinations[2].title} className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-6 sm:p-10">
+            <span className="hidden lg:inline-block text-[#F4C038] text-xs md:text-sm font-bold tracking-widest uppercase mb-1 drop-shadow-md">
+              {heroDestinations[2].tag}
+            </span>
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-black text-white font-heading leading-tight drop-shadow-lg">
+              {heroDestinations[2].title}
+            </h3>
           </div>
+        </div>
 
-          {/* Middle Right */}
-          <div className="w-[21vw] h-[350px] sm:h-[450px] md:h-[550px] z-20 rounded-2xl md:rounded-3xl overflow-hidden relative shrink-0 shadow-xl hidden sm:block">
-            <img loading="lazy" src={heroDestinations[3].image} alt={heroDestinations[3].title} className="w-full h-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-5">
-              <span className="hidden lg:inline-block text-[#F4C038] text-[10px] md:text-xs font-bold tracking-widest uppercase mb-1 drop-shadow-md">
-                {heroDestinations[3].tag}
-              </span>
-              <h3 className="text-sm sm:text-base md:text-xl font-black text-white font-heading leading-tight drop-shadow-lg">
-                {heroDestinations[3].title}
-              </h3>
-            </div>
+        {/* Middle Right */}
+        <div className="w-[21vw] h-[350px] sm:h-[450px] md:h-[550px] z-20 rounded-2xl md:rounded-3xl overflow-hidden relative shrink-0 shadow-xl hidden sm:block">
+          <img loading="lazy" src={heroDestinations[3].image} alt={heroDestinations[3].title} className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-5">
+            <span className="hidden lg:inline-block text-[#F4C038] text-[10px] md:text-xs font-bold tracking-widest uppercase mb-1 drop-shadow-md">
+              {heroDestinations[3].tag}
+            </span>
+            <h3 className="text-sm sm:text-base md:text-xl font-black text-white font-heading leading-tight drop-shadow-lg">
+              {heroDestinations[3].title}
+            </h3>
           </div>
+        </div>
 
-          {/* Outer Right */}
-          <div className="w-[16vw] h-[250px] sm:h-[350px] md:h-[450px] z-10 rounded-2xl md:rounded-3xl overflow-hidden relative shrink-0 shadow-lg hidden sm:block">
-            <img loading="lazy" src={heroDestinations[4].image} alt={heroDestinations[4].title} className="w-full h-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-4">
-              <span className="hidden lg:inline-block text-[#F4C038] text-[9px] md:text-[10px] font-bold tracking-widest uppercase mb-1 drop-shadow-md">
-                {heroDestinations[4].tag}
-              </span>
-              <h3 className="text-xs sm:text-sm md:text-base font-black text-white font-heading leading-tight drop-shadow-lg">
-                {heroDestinations[4].title}
-              </h3>
-            </div>
+        {/* Outer Right */}
+        <div className="w-[16vw] h-[250px] sm:h-[350px] md:h-[450px] z-10 rounded-2xl md:rounded-3xl overflow-hidden relative shrink-0 shadow-lg hidden sm:block">
+          <img loading="lazy" src={heroDestinations[4].image} alt={heroDestinations[4].title} className="w-full h-full object-cover" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050B14]/90 via-black/20 to-transparent flex flex-col justify-end items-center text-center p-4">
+            <span className="hidden lg:inline-block text-[#F4C038] text-[9px] md:text-[10px] font-bold tracking-widest uppercase mb-1 drop-shadow-md">
+              {heroDestinations[4].tag}
+            </span>
+            <h3 className="text-xs sm:text-sm md:text-base font-black text-white font-heading leading-tight drop-shadow-lg">
+              {heroDestinations[4].title}
+            </h3>
           </div>
+        </div>
 
-        </section>
+      </section>
 
       {/* =========================================================================
           SECTION 2: MENGAPA HARUS BANJARMASIN (Container Layout, No Image)
           ========================================================================= */}
       <section className="py-16 sm:py-24 max-w-[1240px] mx-auto px-4 sm:px-6">
         <div className="wisata-reveal bg-gradient-to-br from-[#091422] to-[#0f2438] rounded-[32px] sm:rounded-[40px] border border-[var(--glass-border)] p-8 sm:p-12 lg:p-16 relative shadow-2xl flex flex-col lg:flex-row gap-12 items-center">
-          
+
           {/* Decorative Elements */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-teal-500/10 blur-[80px] rounded-full pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-64 h-64 bg-amber-500/10 blur-[80px] rounded-full pointer-events-none" />
@@ -352,9 +352,8 @@ export default function Wisata() {
                       alt={dest.title}
                       loading="eager"
                       decoding="async"
-                      className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 ease-in-out transform-gpu ${
-                        isActive ? "opacity-100 scale-100 z-10" : "opacity-0 scale-105 z-0"
-                      }`}
+                      className={`absolute inset-0 w-full h-full object-cover transition-all duration-700 ease-in-out transform-gpu ${isActive ? "opacity-100 scale-100 z-10" : "opacity-0 scale-105 z-0"
+                        }`}
                     />
                   );
                 })}
@@ -364,7 +363,7 @@ export default function Wisata() {
 
               {/* Constrained Content Wrapper centered vertically */}
               <div className="w-full max-w-[1400px] mx-auto px-4 sm:px-8 flex flex-col lg:flex-row items-center justify-between relative z-10 gap-8 lg:gap-12">
-                
+
                 {/* Left Text Content */}
                 <div className="w-full lg:w-5/12 flex flex-col justify-center mb-6 lg:mb-0">
                   <div className="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4">
@@ -373,31 +372,31 @@ export default function Wisata() {
                       {activeShowcase.location}
                     </span>
                   </div>
-                  
+
                   <h2 className="text-3xl sm:text-5xl lg:text-7xl font-black text-white capitalize tracking-tight font-heading leading-tight mb-3 sm:mb-6 drop-shadow-2xl">
                     {activeShowcase.title}
                   </h2>
-                  
+
                   <p className="text-xs sm:text-base text-slate-200 font-body leading-relaxed mb-5 sm:mb-10 drop-shadow-md max-w-md">
                     {activeShowcase.desc}
                   </p>
-                  
+
                   <div className="flex items-center gap-6">
                     <div className="flex gap-3">
-                      <button 
+                      <button
                         onClick={handlePrev}
                         className="w-12 h-12 rounded-full border border-white/40 flex items-center justify-center hover:bg-white/10 hover:border-white transition-all text-white backdrop-blur-sm"
                       >
                         <span className="text-lg">←</span>
                       </button>
-                      <button 
+                      <button
                         onClick={handleNext}
                         className="w-12 h-12 rounded-full border border-white/40 flex items-center justify-center hover:bg-white/10 hover:border-white transition-all text-white backdrop-blur-sm"
                       >
                         <span className="text-lg">→</span>
                       </button>
                     </div>
-                    
+
                     <a
                       href={`https://wa.me/6281234567890?text=Halo%20Acil%20Travel,%20mau%20pesan%20tur%20ke%20${encodeURIComponent(activeShowcase.title)}`}
                       target="_blank"
@@ -498,7 +497,7 @@ export default function Wisata() {
             {tLocal('routesSubtitle')}
           </p>
         </div>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-stretch">
           {officialKelotokRoutes.map((route, idx) => (
             <div key={idx} className="wisata-reveal bg-[var(--card-bg)] border border-[var(--glass-border)] rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between hover:border-[#33C3B3] transition-all duration-300 group">
@@ -512,12 +511,12 @@ export default function Wisata() {
                     {route.price}
                   </div>
                 </div>
-                
+
                 <div className="p-6 sm:p-7">
                   <span className="text-[11px] font-bold text-[#33C3B3] uppercase tracking-wider block mb-1">{route.category}</span>
                   <h3 className="text-xl font-black text-[var(--text-main)] font-heading mb-3 leading-tight">{route.title}</h3>
                   <p className="text-xs sm:text-sm text-[var(--text-muted)] font-body leading-relaxed mb-4">{route.desc}</p>
-                  
+
                   <div className="space-y-2 border-t border-[var(--glass-border)] pt-4">
                     <div className="text-xs font-bold text-[var(--text-main)] flex items-center gap-2">
                       <span className="text-[#33C3B3]">✓</span> {language === 'zh' ? '路线' : language === 'en' ? 'Route' : language === 'ms' ? 'Laluan' : 'Rute'}: <span className="font-normal text-[var(--text-muted)]">{route.path}</span>

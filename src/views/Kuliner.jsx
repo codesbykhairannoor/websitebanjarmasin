@@ -197,11 +197,11 @@ export default function Kuliner() {
           <div className="relative w-full h-full flex justify-center items-center drum-container">
             {/* Duplikasi array menjadi 10 item untuk membentuk silinder tertutup */}
             {[...galleryCards, ...galleryCards.slice(0, 4)].map((card, idx) => (
-              <div 
+              <div
                 key={idx}
                 className="drum-card absolute w-[130px] h-[190px] sm:w-[190px] sm:h-[280px] md:w-[300px] md:h-[450px]"
-                style={{ 
-                  transform: `rotateY(${idx * 36}deg) translateZ(var(--drum-z))` 
+                style={{
+                  transform: `rotateY(${idx * 36}deg) translateZ(var(--drum-z))`
                 }}
               >
                 <div className="w-full h-full rounded-3xl overflow-hidden shadow-2xl border border-[var(--glass-border)] relative bg-[var(--card-bg)]">
@@ -222,7 +222,7 @@ export default function Kuliner() {
           CONTAINER UTAMA UNTUK SECTIONS
           ========================================================= */}
       <div className="app-container">
-        
+
         {/* =========================================================
             SECTION 1: INTERACTIVE SPOTLIGHT (SAJIAN UTAMA LEGENDA)
             ========================================================= */}
@@ -247,11 +247,10 @@ export default function Kuliner() {
                 <button
                   key={dish.id}
                   onClick={() => setActiveTab(dish)}
-                  className={`p-3.5 sm:p-4 rounded-2xl text-left font-bold transition-all duration-300 flex items-center gap-3 border ${
-                    activeTab.id === dish.id 
-                      ? 'bg-[#F4C038] text-[var(--martapura-deep)] border-[#F4C038] shadow-[0_4px_20px_rgba(244,192,56,0.3)] lg:translate-x-2' 
+                  className={`p-3.5 sm:p-4 rounded-2xl text-left font-bold transition-all duration-300 flex items-center gap-3 border ${activeTab.id === dish.id
+                      ? 'bg-[#F4C038] text-[var(--martapura-deep)] border-[#F4C038] shadow-[0_4px_20px_rgba(244,192,56,0.3)] lg:translate-x-2'
                       : 'bg-[var(--card-bg)] text-[var(--text-muted)] hover:text-[var(--text-main)] hover:bg-[var(--glass-border)] border-[var(--glass-border)]'
-                  }`}
+                    }`}
                 >
                   <span className="text-2xl sm:text-3xl flex-shrink-0">{dish.icon}</span>
                   <div className="flex flex-col min-w-0">
@@ -295,24 +294,24 @@ export default function Kuliner() {
                           📍 {activeTab.location}
                         </span>
                       </div>
-                      
+
                       <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black font-heading text-[var(--text-main)] mb-4 leading-tight">
                         {activeTab.title}
                       </h3>
-                      
+
                       <p className="text-xs sm:text-sm md:text-base text-[var(--text-muted)] leading-relaxed mb-6">
                         {activeTab.desc}
                       </p>
                     </div>
-                    
+
                     <div className="pt-4 border-t border-[var(--glass-border)] flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
                       <span className="text-[10px] sm:text-xs text-[var(--text-muted)] italic">
                         {tLocal('verifiedNote')}
                       </span>
-                      <a 
-                        href={activeTab.maps} 
-                        target="_blank" 
-                        rel="noopener noreferrer" 
+                      <a
+                        href={activeTab.maps}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#F4C038] text-black font-black rounded-full hover:bg-white hover:text-black transition-all shadow-[0_4px_20px_rgba(244,192,56,0.3)] text-xs sm:text-sm text-center"
                       >
                         {tLocal('navigateBtn')}
@@ -363,9 +362,9 @@ export default function Kuliner() {
             {wadaiCollection.map((wadai, idx) => (
               <div key={idx} className="min-w-[260px] sm:min-w-[300px] md:min-w-[320px] h-[360px] sm:h-[400px] flex-shrink-0 snap-center relative rounded-[2rem] overflow-hidden group cursor-pointer shadow-lg border border-[var(--glass-border)]">
                 <img loading="lazy" decoding="async" src={wadai.img} alt={wadai.name} className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 transform-gpu" />
-                
+
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-90 group-hover:opacity-70 transition-opacity duration-500" />
-                
+
                 <div className="absolute bottom-6 left-6 right-6">
                   <span className="inline-block px-3 py-1 bg-black/40 backdrop-blur-md border border-white/20 rounded-full text-xs font-bold text-white mb-3">
                     {wadai.tag}
@@ -398,9 +397,9 @@ export default function Kuliner() {
                 <p className="text-white/90 text-xs sm:text-base md:text-lg leading-relaxed mb-6 sm:mb-8">
                   {tLocal('section3Desc')}
                 </p>
-                <a 
-                  href="https://maps.google.com/?q=Sentra+Kuliner+Banua+Anyar+Banjarmasin" 
-                  target="_blank" 
+                <a
+                  href="https://maps.google.com/?q=Sentra+Kuliner+Banua+Anyar+Banjarmasin"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 sm:px-8 sm:py-4 bg-[var(--sasirangan-gold)] text-black font-black rounded-full hover:bg-white hover:text-black transition-colors shadow-lg text-xs sm:text-sm"
                 >
@@ -441,7 +440,7 @@ export default function Kuliner() {
         </section>
 
       </div>
-      
+
       <Footer />
     </div>
   );

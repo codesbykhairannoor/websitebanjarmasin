@@ -125,7 +125,7 @@ export default function Home() {
     };
 
     document.title = titles[language] || titles.id;
-    
+
     let metaDesc = document.querySelector('meta[name="description"]');
     if (!metaDesc) {
       metaDesc = document.createElement('meta');
@@ -163,13 +163,13 @@ export default function Home() {
       <section className="relative w-full h-screen min-h-[600px] bg-[var(--bg-main)] pt-[56px] sm:pt-[60px] overflow-hidden flex flex-col border-b border-[var(--glass-border)]">
         {/* Semantic Primary H1 for SEO */}
         <h1 className="sr-only">Visit Banjarmasin - Portal Eksplorasi Wisata & Budaya Kota Seribu Sungai</h1>
-        
+
         {/* DESKTOP ACCORDION (Hidden on Mobile) */}
         <div className="hidden md:flex w-full h-full">
           {showcaseItems.map((item, idx) => {
             const isActive = activeSlide === idx;
             return (
-              <div 
+              <div
                 key={item.id}
                 className={`relative h-full transition-[flex] duration-700 ease-in-out cursor-pointer overflow-hidden group ${isActive ? "flex-[10] lg:flex-[12]" : "flex-[0.85] lg:flex-[1]"}`}
                 onClick={() => setActiveSlide(idx)}
@@ -210,7 +210,7 @@ export default function Home() {
         </div>
 
         {/* MOBILE SLIDER (Hidden on Desktop) */}
-        <div 
+        <div
           className="md:hidden absolute inset-0 w-full h-full z-10 overflow-hidden"
           onTouchStart={handleTouchStart}
           onTouchMove={handleTouchMove}
@@ -257,7 +257,7 @@ export default function Home() {
 
         {/* 1. WISATA IKONIK (BENTO GRID) */}
         <section id="wisata" className="py-12 md:py-20">
-          <motion.div 
+          <motion.div
             className="text-center max-w-4xl mx-auto mb-10 md:mb-16"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -277,8 +277,8 @@ export default function Home() {
 
           <div className="bento-grid">
             {spots.map((s, idx) => (
-              <motion.div 
-                key={s.id} 
+              <motion.div
+                key={s.id}
                 className={`bento-card ${s.span}`}
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -300,7 +300,7 @@ export default function Home() {
             ))}
           </div>
 
-          <motion.div 
+          <motion.div
             className="text-center mt-12"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -313,7 +313,7 @@ export default function Home() {
 
         {/* 2. TASTE OF BANJAR (KULINER) */}
         <section id="kuliner" className="py-12 md:py-20">
-          <motion.div 
+          <motion.div
             className="text-center max-w-4xl mx-auto mb-10 md:mb-16"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -333,7 +333,7 @@ export default function Home() {
 
           <div className="hide-scrollbar flex overflow-x-auto gap-3 md:gap-2 lg:gap-3 mb-10 pb-4 snap-x px-4 sm:justify-center">
             {foods.map((item) => (
-              <button 
+              <button
                 key={item.id}
                 onClick={() => setActiveTab(item.id)}
                 className={`flex flex-col md:flex-row items-center gap-2 md:gap-2.5 shrink-0 snap-center group w-20 md:w-auto md:px-4 md:py-2 md:rounded-full transition-all md:border ${activeTab === item.id ? 'md:bg-[#00665c] md:border-[#00665c] md:shadow-[#00665c]/30 md:shadow-lg' : 'md:bg-transparent md:border-[var(--glass-border)] hover:md:bg-[var(--glass-border)]'}`}
@@ -349,7 +349,7 @@ export default function Home() {
           </div>
 
           <AnimatePresence mode="wait">
-            <motion.div 
+            <motion.div
               key={currentFood.id}
               className="max-w-5xl mx-auto bg-[var(--card-bg)] rounded-[40px] p-6 md:p-8 lg:p-10 border border-[var(--glass-border)] shadow-2xl flex flex-col lg:flex-row gap-10 items-center mx-4 lg:mx-auto"
               initial={{ opacity: 0, scale: 0.95, y: 20 }}
@@ -367,7 +367,7 @@ export default function Home() {
 
               <div className="w-full lg:w-1/2 flex flex-col justify-center text-center lg:text-left">
                 <h3 className="text-2xl md:text-4xl font-black text-[var(--text-main)] font-heading mb-4 leading-tight">{currentFood.name}</h3>
-                
+
                 <div className="inline-flex items-center gap-3 bg-[#33C3B3]/10 px-5 py-2.5 rounded-full border border-[#33C3B3]/20 mb-6 mx-auto lg:mx-0 w-fit max-w-full overflow-hidden">
                   <span className="text-lg shrink-0 drop-shadow-sm">🌿</span>
                   <p className="text-xs md:text-sm font-bold text-[#33C3B3] leading-snug truncate whitespace-normal sm:whitespace-nowrap line-clamp-2 sm:line-clamp-none">{currentFood.aroma}</p>
@@ -380,7 +380,7 @@ export default function Home() {
             </motion.div>
           </AnimatePresence>
 
-          <motion.div 
+          <motion.div
             className="text-center mt-12"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -394,7 +394,7 @@ export default function Home() {
         {/* 3. JANTUNG BUDAYA & SEJARAH */}
         <section id="budaya" className="py-12 md:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <motion.div 
+            <motion.div
               className="text-center lg:text-left"
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -410,7 +410,7 @@ export default function Home() {
               <p className="hero-subtitle mx-auto lg:mx-0 mb-8 px-2 lg:px-0">
                 {t('home.budaya.desc')}
               </p>
-              
+
               <div className="flex flex-col gap-6 mb-8 text-left px-4 lg:px-0">
                 <div className="flex gap-4 items-start p-6 rounded-3xl bg-[var(--card-bg)] border border-[var(--glass-border)] shadow-sm hover:shadow-lg transition-shadow">
                   <span className="text-3xl md:text-4xl shrink-0">🧵</span>
@@ -431,16 +431,16 @@ export default function Home() {
               <Link href={getHref('/budaya')} className="btn-gateway inline-block">{t('home.budaya.btnText')}</Link>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               className="relative lg:h-[700px] rounded-[40px] overflow-hidden group shadow-2xl border-4 border-[var(--card-bg)] mx-4 lg:mx-0"
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <img 
-                src="/home/hero_pasar_terapung.webp" 
-                alt="Pasar Terapung Lok Baintan" 
+              <img
+                src="/home/hero_pasar_terapung.webp"
+                alt="Pasar Terapung Lok Baintan"
                 loading="lazy"
                 className="w-full h-[450px] lg:h-full object-cover transition-transform duration-1000 group-hover:scale-105"
               />
@@ -462,10 +462,10 @@ export default function Home() {
         {/* 4. SMART CITY & EKOLOGI */}
         <section id="smartcity" className="py-16 md:py-24 relative overflow-hidden rounded-[40px] my-8 shadow-2xl border border-[var(--glass-border)] mx-4 md:mx-0">
           <div className="absolute inset-0 z-0">
-            <img src="/profil kota/trans banjarbakula.webp" className="w-full h-full object-cover brightness-[0.7]" alt="Smart City Night" loading="lazy"/>
+            <img src="/profil kota/trans banjarbakula.webp" className="w-full h-full object-cover brightness-[0.7]" alt="Smart City Night" loading="lazy" />
             <div className="absolute inset-0 bg-gradient-to-r from-[#091422]/95 via-[#091422]/70 to-[#33C3B3]/20"></div>
           </div>
-          
+
           <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 items-center px-6 md:px-16 h-full py-10">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -486,7 +486,7 @@ export default function Home() {
                 {t('home.smartCity.btnText')}
               </Link>
             </motion.div>
-            
+
             <motion.div
               className="flex flex-col gap-4"
               initial={{ opacity: 0, scale: 0.95 }}
@@ -521,7 +521,7 @@ export default function Home() {
 
         {/* 5. PANDUAN & AKOMODASI */}
         <section id="panduan-akomodasi" className="py-16 md:py-24 border-t border-[var(--glass-border)]">
-          <motion.div 
+          <motion.div
             className="text-center max-w-4xl mx-auto mb-10 md:mb-16"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -541,8 +541,8 @@ export default function Home() {
 
           <div className="flex overflow-x-auto lg:grid lg:grid-cols-3 gap-6 pb-8 pt-4 snap-x hide-scrollbar px-4 lg:px-0">
             {accommodationItems.map((item, idx) => (
-              <motion.div 
-                key={idx} 
+              <motion.div
+                key={idx}
                 className="min-w-[280px] sm:min-w-[320px] lg:min-w-0 bg-[var(--card-bg)] rounded-[40px] overflow-hidden shadow-[0_10px_40px_rgba(0,0,0,0.05)] border border-[var(--glass-border)] snap-center group flex flex-col"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -550,7 +550,7 @@ export default function Home() {
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
               >
                 <div className="h-[220px] relative overflow-hidden">
-                  <img src={item.img} alt={item.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"/>
+                  <img src={item.img} alt={item.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                   <span className="absolute top-4 left-4 bg-black/60 backdrop-blur-md text-white text-[10px] sm:text-xs font-bold px-4 py-2 rounded-full border border-white/20 uppercase tracking-wider">{item.badge}</span>
                 </div>
                 <div className="p-6 md:p-8 flex-1 flex flex-col">
@@ -563,7 +563,7 @@ export default function Home() {
               </motion.div>
             ))}
           </div>
-          
+
           <div className="text-center mt-6">
             <Link href={getHref('/panduan')} className="btn-gateway inline-block">{t('home.panduan.btnText')}</Link>
           </div>
@@ -594,22 +594,22 @@ export default function Home() {
 
               <div className="flex overflow-x-auto md:flex-wrap gap-3 pb-4 md:pb-0 hide-scrollbar snap-x -mx-5 px-5 md:mx-0 md:px-0">
                 {['lokbaintan', 'siring', 'sotoamat', 'pulaukembang'].map(key => {
-                   const icon = key==='lokbaintan' ? '🛶' : key==='siring' ? '🗼' : key==='sotoamat' ? '🍲' : '🏝️';
-                   return (
-                    <button 
+                  const icon = key === 'lokbaintan' ? '🛶' : key === 'siring' ? '🗼' : key === 'sotoamat' ? '🍲' : '🏝️';
+                  return (
+                    <button
                       key={key}
                       className={`shrink-0 snap-center map-tab-btn px-5 py-3 rounded-full font-bold text-sm transition-all border shadow-sm ${activeSpot === key ? 'bg-[#F4C038] border-[#F4C038] text-[#091422] shadow-[#F4C038]/30' : 'bg-transparent border-[var(--glass-border)] text-[var(--text-main)] hover:bg-[var(--glass-border)]'}`}
                       onClick={() => setActiveSpot(key)}
                     >
                       {icon} {t(`home.planner.spots.${key}.title`).split(' ').slice(-2).join(' ')}
                     </button>
-                   )
+                  )
                 })}
               </div>
             </div>
 
             <AnimatePresence mode="wait">
-              <motion.div 
+              <motion.div
                 key={activeSpot}
                 className="w-full lg:w-[450px] shrink-0 bg-[var(--bg-main)] rounded-[32px] p-6 md:p-8 border border-[var(--glass-border)] shadow-xl relative z-10"
                 initial={{ opacity: 0, x: 20 }}
@@ -637,10 +637,10 @@ export default function Home() {
                   </div>
                 </div>
 
-                <a 
-                  href={currentMap.mapsUrl} 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
+                <a
+                  href={currentMap.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full block text-center bg-[#F4C038] hover:bg-white text-[#091422] font-black text-sm py-4 rounded-full transition-colors shadow-lg"
                 >
                   🗺️ {t('home.planner.ctaMaps')}

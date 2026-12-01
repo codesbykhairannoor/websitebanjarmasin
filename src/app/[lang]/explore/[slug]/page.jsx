@@ -9,23 +9,23 @@ const dataset = JSON.parse(fs.readFileSync(datasetPath, 'utf8'));
 export async function generateStaticParams() {
   const locales = ['id', 'en', 'ms', 'zh'];
   const params = [];
-  
+
   for (const lang of locales) {
     for (const record of dataset) {
       params.push({ lang, slug: record.slug });
     }
   }
-  
+
   return params;
 }
 
 export async function generateMetadata({ params }) {
   const { lang, slug } = await params;
   const record = dataset.find(r => r.slug === slug);
-  
+
   if (!record) return { title: 'Not Found' };
-  
-  const canonicalUrl = lang === 'id' 
+
+  const canonicalUrl = lang === 'id'
     ? `https://www.visitbanjarmasin.id/explore/${slug}`
     : `https://www.visitbanjarmasin.id/${lang}/explore/${slug}`;
 
@@ -64,7 +64,7 @@ export async function generateMetadata({ params }) {
 export default async function PSEOPage({ params }) {
   const { lang, slug } = await params;
   const record = dataset.find(r => r.slug === slug);
-  
+
   if (!record) {
     return <div className="p-20 text-center">Halaman tidak ditemukan.</div>;
   }
@@ -131,7 +131,7 @@ export default async function PSEOPage({ params }) {
   return (
     <div className="min-h-screen pt-24 pb-16 px-4 bg-[var(--bg-main)] text-[var(--text-main)] font-body">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      
+
       <div className="max-w-4xl mx-auto space-y-8">
         {/* Breadcrumb */}
         <nav className="text-sm text-[var(--text-muted)]">
@@ -156,16 +156,16 @@ export default async function PSEOPage({ params }) {
         <section className="bg-[var(--card-bg)] border border-[var(--glass-border)] rounded-3xl p-6 sm:p-10 space-y-6">
           <h2 className="font-heading font-bold text-2xl">Jelajahi {record.location}</h2>
           <p className="text-[var(--text-muted)] leading-relaxed">
-            Banjarmasin, khususnya kawasan <strong>{record.location}</strong>, menawarkan berbagai daya tarik wisata dan fasilitas lengkap. 
+            Banjarmasin, khususnya kawasan <strong>{record.location}</strong>, menawarkan berbagai daya tarik wisata dan fasilitas lengkap.
             Mencari <strong>{record.category}</strong> kini semakin mudah dengan panduan lokal resmi kami.
           </p>
           <p className="text-[var(--text-muted)] leading-relaxed">
             Sebagai "Kota Seribu Sungai", pastikan Anda juga menyempatkan diri mengunjungi Pasar Terapung dan menikmati soto Banjar yang autentik saat Anda berada di {record.location}.
           </p>
-          
+
           <div className="pt-6">
-            <Link 
-              href={wisataHref} 
+            <Link
+              href={wisataHref}
               className="inline-flex items-center justify-center px-6 py-3 bg-[#00A896] hover:bg-[#33C3B3] text-white font-bold rounded-xl transition-colors"
             >
               Lihat Semua Destinasi Wisata
