@@ -184,6 +184,26 @@ scanForBadPatterns('public');
 console.log('   Anti-regression scan complete across all src/ and public/ source files.\n');
 
 // ----------------------------------------------------
+// 8. AUDIT GLOBAL AI/AEO/GEO STANDARDS
+// ----------------------------------------------------
+console.log('8️⃣  AUDITING GLOBAL AI SEARCH, AEO, ROBOTS & LLMS.TXT STANDARDS...');
+assert(robotsContent.includes('OAI-SearchBot'), 'robots.txt must explicitly allow OAI-SearchBot');
+assert(robotsContent.includes('PerplexityBot'), 'robots.txt must explicitly allow PerplexityBot');
+assert(robotsContent.includes('ClaudeBot'), 'robots.txt must explicitly allow ClaudeBot');
+assert(robotsContent.includes('Disallow: /admin'), 'robots.txt must disallow /admin');
+
+const llmsTxt = fs.readFileSync('public/llms.txt', 'utf8');
+const llmsFullTxt = fs.readFileSync('public/llms-full.txt', 'utf8');
+assert(llmsTxt.includes('https://www.visitbanjarmasin.id/en'), 'llms.txt must include English portal links');
+assert(llmsFullTxt.length > 1500, 'llms-full.txt must contain rich structured AEO context');
+
+const homePageCode = fs.readFileSync('src/app/[lang]/page.jsx', 'utf8');
+const blogDetailPageCode = fs.readFileSync('src/app/[lang]/blog/[slug]/page.jsx', 'utf8');
+assert(homePageCode.includes('application/ld+json'), 'Home page.jsx must render SSR JSON-LD');
+assert(blogDetailPageCode.includes('application/ld+json'), 'Blog detail page.jsx must render SSR JSON-LD');
+console.log('   Global AI, AEO, GEO & SSR Schema standards verified.\n');
+
+// ----------------------------------------------------
 // FINAL RESULT SUMMARY
 // ----------------------------------------------------
 console.log('====================================================');

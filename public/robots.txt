@@ -1,10 +1,51 @@
+# Robots.txt — Visit Banjarmasin (https://www.visitbanjarmasin.id)
+# Global Standard for Search Engines, AEO & Generative AI Crawlers
+
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /api/
 
-# Mengizinkan bot AI agar website Banjarmasin bisa direkomendasikan di Google AI Overviews dan ChatGPT
+# Google Search & Google AI Overviews / Gemini
+User-agent: Googlebot
+Allow: /
 User-agent: Google-Extended
+Allow: /
+
+# OpenAI (ChatGPT Search, Live Browsing & Model Training)
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
 Allow: /
 User-agent: GPTBot
 Allow: /
 
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# Microsoft Bing & Copilot
+User-agent: Bingbot
+Allow: /
+
+# Apple Intelligence & Siri
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemaps & LLM Context
 Sitemap: https://www.visitbanjarmasin.id/sitemap.xml
+# LLMs: https://www.visitbanjarmasin.id/llms.txt
+# LLMs Full: https://www.visitbanjarmasin.id/llms-full.txt

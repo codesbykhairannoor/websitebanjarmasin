@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import Navbar from "../../../../components/Navbar";
 import Footer from "../../../../components/Footer";
 import BlogDetailClient from "./BlogDetailClient";
+import { getBlogDetailSchemas } from "../../../../lib/seo-schemas";
 
 async function getBlogs() {
   try {
@@ -70,9 +71,17 @@ export default async function BlogDetailPage({ params }) {
   if (!blog) notFound();
 
   const otherBlogs = blogs.filter((b) => b.slug !== slug).slice(0, 3);
+  const schemas = getBlogDetailSchemas(lang, blog);
 
   return (
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] flex flex-col">
+      {schemas.map((schema, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
       <Navbar />
       <BlogDetailClient blog={blog} otherBlogs={otherBlogs} lang={lang} />
       <Footer />

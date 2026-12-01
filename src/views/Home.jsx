@@ -6,10 +6,12 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Link from 'next/link';
 import { useLanguage } from '../context/LanguageContext';
+import { HOME_FAQ_DATA } from '../lib/seo-schemas';
 
 export default function Home() {
   const { language, t, getHref } = useLanguage();
   const [activeSlide, setActiveSlide] = useState(0);
+  const [openFaq, setOpenFaq] = useState(0);
   const [touchStart, setTouchStart] = useState(null);
   const [touchEnd, setTouchEnd] = useState(null);
 
@@ -131,91 +133,6 @@ export default function Home() {
       document.head.appendChild(metaDesc);
     }
     metaDesc.setAttribute('content', descriptions[language] || descriptions.id);
-
-    const schemaData = {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebSite",
-          "@id": window.location.origin + "/#website",
-          "url": window.location.origin,
-          "name": "Visit Banjarmasin",
-          "description": descriptions[language] || descriptions.id,
-          "publisher": { "@id": window.location.origin + "/#organization" },
-          "potentialAction": [{
-            "@type": "SearchAction",
-            "target": {
-              "@type": "EntryPoint",
-              "urlTemplate": window.location.origin + (language === 'id' ? '/wisata?q={search_term_string}' : `/${language}/wisata?q={search_term_string}`)
-            },
-            "query-input": "required name=search_term_string"
-          }]
-        },
-        {
-          "@type": "Organization",
-          "@id": window.location.origin + "/#organization",
-          "name": "Pemerintah Kota Banjarmasin",
-          "url": window.location.origin,
-          "logo": {
-            "@type": "ImageObject",
-            "url": window.location.origin + "/logo-banjarmasin.webp"
-          }
-        },
-        {
-          "@type": "ItemList",
-          "itemListElement": [
-            {
-              "@type": "SiteNavigationElement",
-              "position": 1,
-              "name": "Wisata Unggulan",
-              "description": "Destinasi wisata terbaik di Banjarmasin.",
-              "url": window.location.origin + getHref('/wisata')
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 2,
-              "name": "Kuliner Khas",
-              "description": "Makanan dan jajanan legendaris khas Banjar.",
-              "url": window.location.origin + getHref('/kuliner')
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 3,
-              "name": "Sejarah & Budaya",
-              "description": "Jelajahi sejarah dan kebudayaan Kota Banjarmasin.",
-              "url": window.location.origin + getHref('/sejarah')
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 4,
-              "name": "Panduan Travel",
-              "description": "Tips dan akomodasi selama di Banjarmasin.",
-              "url": window.location.origin + getHref('/panduan')
-            },
-            {
-              "@type": "SiteNavigationElement",
-              "position": 5,
-              "name": "Virtual Tour 3D",
-              "description": "Jelajahi kota Banjarmasin dalam bentuk 3 dimensi.",
-              "url": window.location.origin + getHref('/culture-verse')
-            }
-          ]
-        }
-      ]
-    };
-
-    let schemaScript = document.getElementById('jsonld-schema');
-    if (!schemaScript) {
-      schemaScript = document.createElement('script');
-      schemaScript.setAttribute('type', 'application/ld+json');
-      schemaScript.setAttribute('id', 'jsonld-schema');
-      document.head.appendChild(schemaScript);
-    }
-    schemaScript.textContent = JSON.stringify(schemaData);
-
-    return () => {
-      if (schemaScript) schemaScript.remove();
-    };
   }, [language]);
 
   // Akomodasi Images & Badges (Combined with dynamic translation cards)
@@ -730,6 +647,51 @@ export default function Home() {
                 </a>
               </motion.div>
             </AnimatePresence>
+          </div>
+        </section>
+
+        {/* =========================================================
+            SECTION: AEO QUICK ANSWERS & FAQ ACCORDION
+            ========================================================= */}
+        <section id="faq" className="py-12 md:py-16">
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-8 md:mb-10">
+              <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#33C3B3] bg-[#33C3B3]/10 px-4 py-1.5 rounded-full mb-3">
+                {language === 'en' ? 'Quick Travel Answers' : language === 'ms' ? 'Jawapan Pantas Pelancongan' : language === 'zh' ? '旅游常见问题解答' : 'Informasi & FAQ Wisata'}
+              </span>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black font-heading text-[var(--text-main)]">
+                {language === 'en' ? 'Frequently Asked Questions About Banjarmasin' : language === 'ms' ? 'Soalan Lazim Mengenai Banjarmasin' : language === 'zh' ? '关于班贾尔马辛的常见问题' : 'Pertanyaan Populer Seputar Wisata Banjarmasin'}
+              </h2>
+            </div>
+
+            <div className="space-y-3">
+              {(HOME_FAQ_DATA[language] || HOME_FAQ_DATA.id).map((item, idx) => {
+                const isOpen = openFaq === idx;
+                return (
+                  <div
+                    key={idx}
+                    className="rounded-2xl bg-[var(--card-bg)] border border-[var(--glass-border)] overflow-hidden transition-colors"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setOpenFaq(isOpen ? -1 : idx)}
+                      aria-expanded={isOpen}
+                      className="w-full flex items-center justify-between gap-4 p-5 text-left font-heading font-bold text-sm sm:text-base text-[var(--text-main)] hover:text-[#33C3B3] transition-colors"
+                    >
+                      <span>{item.q}</span>
+                      <span className="text-[#F4C038] text-xl font-black shrink-0" aria-hidden="true">
+                        {isOpen ? '−' : '+'}
+                      </span>
+                    </button>
+                    {isOpen && (
+                      <div className="px-5 pb-5 pt-0 text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed aeo-faq-answer border-t border-[var(--glass-border)]/50 mt-1 pt-4">
+                        {item.a}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </section>
 

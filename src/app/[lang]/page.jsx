@@ -1,4 +1,5 @@
 import Home from "../../views/Home";
+import { getHomeSchemas } from "../../lib/seo-schemas";
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
@@ -51,6 +52,16 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function HomePage() {
-  return <Home />;
+export default async function HomePage({ params }) {
+  const { lang } = await params;
+  const schemaData = getHomeSchemas(lang);
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
+      />
+      <Home />
+    </>
+  );
 }

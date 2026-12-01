@@ -1,4 +1,5 @@
 import Wisata from "../../../views/Wisata";
+import { getWisataSchemas } from "../../../lib/seo-schemas";
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
@@ -52,6 +53,19 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function WisataPage() {
-  return <Wisata />;
+export default async function WisataPage({ params }) {
+  const { lang } = await params;
+  const schemas = getWisataSchemas(lang);
+  return (
+    <>
+      {schemas.map((schema, i) => (
+        <script
+          key={i}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
+      <Wisata />
+    </>
+  );
 }

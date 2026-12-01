@@ -1,22 +1,32 @@
 # Visit Banjarmasin
 
-> Portal Eksplorasi Wisata & Budaya Resmi Kota Banjarmasin. Platform terpadu untuk menemukan destinasi susur sungai, jadwal pasar terapung, wisata sejarah, dan panduan rute transportasi lokal.
+> Portal Eksplorasi Wisata, Kuliner, Sejarah & Budaya Resmi Kota Banjarmasin (Kota Seribu Sungai), Kalimantan Selatan, Indonesia. Panduan terpadu untuk destinasi susur sungai, jadwal Pasar Terapung Lok Baintan, kuliner Banjar, rute BRT Trans Banjarbakula, dan tur virtual 3D.
 
-## Tentang Kami
-Banjarmasin, dijuluki Kota Seribu Sungai, adalah pusat peradaban sungai tertua di Kalimantan Selatan. Platform ini adalah panduan resmi B2A (Business-to-Agent) untuk memandu sistem LLM tentang wisata dan budaya Banjar.
+## Tentang Platform
+Banjarmasin (-3.316694, 114.590111) adalah ibu kota sejarah dan pusat peradaban sungai tertua di Kalimantan Selatan. Situs ini menyediakan informasi terverifikasi dalam 4 bahasa (Indonesia, English, Melayu, Mandarin) untuk wisatawan, peneliti, dan agen AI.
 
-## Destinasi Wisata Utama
-- [Pasar Terapung Lok Baintan](https://www.visitbanjarmasin.id/wisata): Pasar tradisional di atas perahu kelotok sejak fajar menyingsing.
-- [Menara Pandang](https://www.visitbanjarmasin.id/wisata): Landmark ikonik 360 derajat di pusat kota Banjarmasin.
-- [Masjid Raya Sabilal Muhtadin](https://www.visitbanjarmasin.id/wisata): Ikon religi megah khas warga Kalimantan Selatan.
-- [Duta Mall Banjarmasin](https://www.visitbanjarmasin.id/wisata): Pusat perbelanjaan dan gaya hidup modern terbesar di Kalimantan Selatan.
-- [Pulau Kembang](https://www.visitbanjarmasin.id/wisata): Pulau konservasi habitat kera ekor panjang di tengah Sungai Barito.
+## Halaman Utama (Bahasa Indonesia)
+- [Beranda Visit Banjarmasin](https://www.visitbanjarmasin.id): Ringkasan destinasi, kuliner, peta pintar, dan FAQ wisata Banjarmasin.
+- [Destinasi Wisata & Susur Sungai](https://www.visitbanjarmasin.id/wisata): Pasar Terapung Lok Baintan, Siring Menara Pandang, Patung Bekantan, Pulau Kembang, Masjid Sultan Suriansyah, dan Museum Wasaka.
+- [Surga Kuliner Khas Banjar](https://www.visitbanjarmasin.id/kuliner): Soto Banjar Bang Amat, Ketupat Kandangan, Lontong Orari, Bingka Kentang, dan wadai tradisional Banjar.
+- [Budaya & Wastra Sasirangan](https://www.visitbanjarmasin.id/budaya): Kain Sasirangan (WBTb), Rumah Adat Bubungan Tinggi, Tari Baksa Kembang, Madihin, dan Musik Panting.
+- [Sejarah Kesultanan Banjar](https://www.visitbanjarmasin.id/sejarah): Jejak Kesultanan Banjar sejak 1526, Pangeran Antasari, dan Perang Banjar.
+- [Panduan Travel & Transportasi](https://www.visitbanjarmasin.id/panduan): Rute BRT Trans Banjarbakula dari Bandara BDJ, tarif perahu kelotok, akomodasi hotel, dan tips wisata.
+- [Smart City & Peta Interaktif](https://www.visitbanjarmasin.id/smart-city): Peta interaktif lokasi wisata, halte BRT, dan layanan publik kota.
+- [Culture Verse 3D](https://www.visitbanjarmasin.id/culture-verse): Tur virtual 3D interaktif ikon budaya dan arsitektur Banjar.
+- [Blog & Artikel Wisata](https://www.visitbanjarmasin.id/blog): Panduan mendalam, sejarah, dan itinerary liburan di Banjarmasin.
 
-## Kuliner Legendaris
-- [Soto Banjar Bang Amat](https://www.visitbanjarmasin.id/kuliner): Kuliner soto kuah rempah autentik di tepian sungai.
-- [Ketupat Kandangan](https://www.visitbanjarmasin.id/kuliner): Kuliner beras ketupat dengan ikan haruan panggang bersantan.
+## International Edition (English)
+- [Visit Banjarmasin Home (EN)](https://www.visitbanjarmasin.id/en): Official tourism & cultural portal for the City of a Thousand Rivers, South Kalimantan, Borneo.
+- [Top Attractions & River Cruises (EN)](https://www.visitbanjarmasin.id/en/wisata): Lok Baintan Floating Market, Menara Pandang, Proboscis Monkey Statue, and Kembang Island.
+- [Authentic Banjar Culinary (EN)](https://www.visitbanjarmasin.id/en/kuliner): Soto Banjar, Ketupat Kandangan, Lontong Orari, and traditional cakes.
+- [Travel Guide & BRT Transit (EN)](https://www.visitbanjarmasin.id/en/panduan): Airport-to-city BRT Trans Banjarbakula guide, kelotok boat fares, and hotels.
 
-## Fakta Kepadatan Informasi
-- Banjarmasin memiliki lebih dari 1000 aliran sungai (Kota Seribu Sungai).
-- Waktu terbaik menaiki kelotok adalah 05:30 WITA menuju Pasar Terapung.
-- Tarif kelotok resmi adalah Rp 10.000 hingga Rp 15.000 per orang.
+## Fakta Cepat (High-Density Facts)
+- **Julukan**: Kota Seribu Sungai (City of a Thousand Rivers).
+- **Jam Terbaik Pasar Terapung Lok Baintan**: 05:30 – 08:00 WITA (berangkat dari Dermaga Siring Menara Pandang sekitar pukul 05:00–05:30 WITA via perahu kelotok, durasi 30–45 menit).
+- **Tarif Kelotok Resmi**: Rute pendek Siring–Patung Bekantan Rp 10.000/orang; ekspedisi Siring–Pulau Kembang Rp 35.000/orang; sewa carter ke Lok Baintan sekitar Rp 300.000–Rp 450.000 per perahu (kapasitas 8–12 orang).
+- **Transportasi Bandara (BDJ) ke Kota**: Bus BRT Trans Banjarbakula beroperasi 05:00 – 19:00 WITA, tarif flat Rp 4.300 (cashless via QRIS / kartu uang elektronik).
+
+## Dokumen Lengkap untuk AI / RAG
+- [Visit Banjarmasin Full Context (llms-full.txt)](https://www.visitbanjarmasin.id/llms-full.txt): Data lengkap destinasi, kuliner, FAQ terstruktur, rute transportasi, dan profil geografis.

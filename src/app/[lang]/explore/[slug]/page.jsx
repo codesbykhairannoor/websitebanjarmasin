@@ -72,16 +72,60 @@ export default async function PSEOPage({ params }) {
   const homeHref = lang === 'id' ? '/' : `/${lang}`;
   const wisataHref = lang === 'id' ? '/wisata' : `/${lang}/wisata`;
 
-  // Schema.org specifically for this pSEO page
+  // Schema.org specifically for this pSEO page (Article + Place + BreadcrumbList)
+  const pageUrl = lang === 'id'
+    ? `https://www.visitbanjarmasin.id/explore/${slug}`
+    : `https://www.visitbanjarmasin.id/${lang}/explore/${slug}`;
+
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": record.title,
-    "description": record.description,
-    "author": {
-      "@type": "Organization",
-      "name": "Visit Banjarmasin"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": record.title,
+        "description": record.description,
+        "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
+        "author": {
+          "@type": "Organization",
+          "name": "Visit Banjarmasin",
+          "url": "https://www.visitbanjarmasin.id"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Visit Banjarmasin",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.visitbanjarmasin.id/logo-banjarmasin.webp"
+          }
+        },
+        "about": {
+          "@type": "Place",
+          "name": `${record.location}, Banjarmasin`,
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -3.316694,
+            "longitude": 114.590111
+          }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": lang === 'id' ? "https://www.visitbanjarmasin.id" : `https://www.visitbanjarmasin.id/${lang}`
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": record.category,
+            "item": pageUrl
+          }
+        ]
+      }
+    ]
   };
 
   return (

@@ -106,38 +106,6 @@ export default function Wisata() {
       document.head.appendChild(metaDesc);
     }
     metaDesc.setAttribute('content', descriptions[language] || descriptions.id);
-
-    // Inject JSON-LD Schema
-    const schemaData = {
-      "@context": "https://schema.org",
-      "@type": "ItemPage",
-      "name": titles[language] || titles.id,
-      "description": descriptions[language] || descriptions.id,
-      "url": window.location.href,
-      "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": heroDestinations.map((d, index) => ({
-          "@type": "ListItem",
-          "position": index + 1,
-          "name": d.title,
-          "description": d.desc,
-          "image": window.location.origin + d.image
-        }))
-      }
-    };
-
-    let schemaScript = document.getElementById('jsonld-schema');
-    if (!schemaScript) {
-      schemaScript = document.createElement('script');
-      schemaScript.setAttribute('type', 'application/ld+json');
-      schemaScript.setAttribute('id', 'jsonld-schema');
-      document.head.appendChild(schemaScript);
-    }
-    schemaScript.textContent = JSON.stringify(schemaData);
-
-    return () => {
-      if (schemaScript) schemaScript.remove();
-    };
   }, [language]);
   const handleNext = () => {
     setCarouselItems(prev => {

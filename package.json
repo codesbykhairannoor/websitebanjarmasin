@@ -8,6 +8,7 @@
     "prebuild": "node scripts/test-seo-audit.mjs",
     "build": "next build --webpack",
     "test:seo": "node scripts/test-seo-audit.mjs",
+    "seo:indexnow": "node scripts/ping-indexnow.mjs",
     "start": "next start",
     "lint": "next lint"
   },
